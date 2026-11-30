@@ -51,14 +51,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 h1,h2,h3{font-weight:700;line-height:1.12;letter-spacing:-.015em;margin:0;text-wrap:balance}
 p{margin:0}
 .wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,4vw);padding-right:max(16px,4vw)}
-.band{padding-block:clamp(52px,7vw,96px)}
+.band{padding-block:clamp(36px,4.6vw,64px)}
 .band.mist{background:var(--mist)}
 .band.deep{background:var(--bay);color:var(--bay-ink)}
 .label{font:600 .78rem/1.3 var(--head);color:var(--muted);letter-spacing:.02em}
 .deep .label{color:var(--bay-muted)}
 .lede{font-size:1.15rem;max-width:62ch}
 .muted{color:var(--muted)}
-.head{display:grid;gap:12px;max-width:780px;margin-bottom:36px}
+.head{display:grid;gap:10px;max-width:780px;margin-bottom:26px}
 .head h2{font-size:clamp(1.7rem,3.3vw,2.5rem)}
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--btn);color:var(--btn-ink);text-decoration:none;font-weight:600;font-size:.96rem;padding:13px 22px;border-radius:3px;border:0;cursor:pointer;min-height:44px}
 .btn:hover{filter:brightness(1.08)}
@@ -465,7 +465,7 @@ nav.main .dd-panel a:hover,nav.main .dd-panel a:focus-visible{background:#1F5C85
 
 /* page heads */
 .phead{background:var(--mist);border-bottom:1px solid var(--line)}
-.phead .wrap{padding-block:clamp(48px,7vw,88px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:center}
+.phead .wrap{padding-block:clamp(36px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:center}
 .phead h1{font-size:clamp(2rem,4.6vw,3.3rem);margin-top:12px}
 .phead .lede{margin-top:16px}
 .phead svg{width:100%;max-width:340px;justify-self:end;height:auto}
@@ -684,6 +684,40 @@ main h3{font-size:1.1rem!important}
 .faq .tog{font-size:.82rem;color:var(--link);font-weight:600;white-space:nowrap}
 .faq details[open] .tog::after{content:" \2191"}.faq details:not([open]) .tog::after{content:" \2193"}
 .faq details p{margin:0 0 18px!important;max-width:72ch;color:var(--muted)}
+
+/* AI check framed tool */
+.tool{max-width:1080px;border:1px solid #C9D6DF;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(22,58,79,.08);margin-top:8px}
+.tool-h{display:flex;align-items:center;gap:14px;padding:16px 22px;background:#163A4F;color:#F3EEE7}
+.tool-h b{display:block;font-size:1.08rem;letter-spacing:.01em}
+.tool-h div span{display:block;font-size:.84rem;color:#B9C6CE;margin-top:2px}
+.tool-ic{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;color:#F4A11E;flex:none}
+.tool-ic svg{width:22px;height:22px}
+.tool-tag{margin-left:auto;font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border:1px solid rgba(255,255,255,.35);border-radius:99px;color:#F3EEE7;white-space:nowrap}
+.tool-b{background:#E8F0F5;padding:20px}
+.tool-b .qa{background:#fff;border-color:#D3DEE5}
+.tool-b .airesult{margin-top:18px;max-width:none}
+@media (prefers-color-scheme:dark){.tool{border-color:#2B4A5E}.tool-b{background:#14303F}.tool-b .qa{background:var(--bg);border-color:#2B4A5E}}
+@media (max-width:560px){.tool-b{padding:12px}.tool-tag{display:none}.tool-h{padding:14px 16px}}
+
+/* Insights */
+.ins-list{display:grid;gap:16px;max-width:860px}
+.ins-card{display:block;padding:24px 26px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:inherit;transition:border-color .15s,box-shadow .15s,transform .15s}
+.ins-card:hover{border-color:var(--hover);box-shadow:0 8px 24px rgba(22,58,79,.1);transform:translateY(-2px)}
+.ins-card h2{font-size:1.35rem!important;margin:6px 0 8px}
+.ins-card p{color:var(--muted);margin:0}
+.ins-meta{font-size:.82rem;color:var(--muted);letter-spacing:.02em}
+.ins-more{display:inline-block;margin-top:12px;font-weight:600;color:var(--link)}
+.art-wrap{max-width:740px}
+.art h1{margin:8px 0 6px}
+.art-by{color:var(--muted);margin-bottom:24px!important}
+.art p,.art li{font-size:1.06rem;line-height:1.7}
+.art p{margin:0 0 16px!important}.art .ins-meta{margin-bottom:4px!important}.art-cta p{margin:0!important}
+.art h2{margin:34px 0 12px}
+.art ol{padding-left:1.3em;display:grid;gap:8px}
+.art-cta{margin:28px 0;padding:18px 22px;border-left:3px solid var(--red);background:var(--mist);border-radius:0 10px 10px 0}
+.art-cta ul{margin:6px 0 0;padding-left:1.2em}
+.art-bio{margin-top:28px!important;padding-top:18px;border-top:1px solid var(--line);font-size:.95rem!important;color:var(--muted)}
+.art-note{font-size:.85rem!important;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -742,14 +776,18 @@ main h3{font-size:1.1rem!important}
     <svg class="ill" viewBox="0 0 240 180" aria-hidden="true"><use href="#a-ai"/></svg></div></div>
 
   <section class="band" id="sec-ai-check"><div class="wrap">
-    <div class="head"><p class="label">AI readiness check · 8 questions · about 2 minutes</p><h2>Am I behind?</h2><p class="muted">Every leadership team is asking. This check skips the hype and looks at what actually decides it: who owns it, your data, your rules, and your people. Nothing leaves this page unless you choose to send it.</p></div>
+    <div class="head"><p class="label">Free AI readiness check</p><h2>Am I behind?</h2><p class="muted">Every leadership team is asking. This check skips the hype and looks at what actually decides it: who owns it, your data, your rules, and your people. Nothing leaves this page unless you choose to send it.</p></div>
     <div class="whynow"><div><b>45%</b><span>of U.S. workers already use AI on the job.</span></div><div><b>1 in 5</b><span>businesses say they formally use it.</span></div><div><b>37%</b><span>of firms with 250+ employees do.</span></div></div>
     <p class="whynow-src">Your people are likely ahead of your policy. Sources: <a href="https://www.stlouisfed.org/on-the-economy/2026/sep/what-work-does-generative-ai-do" target="_blank" rel="noopener">St. Louis Fed</a>, May 2026; <a href="https://census.gov/library/stories/2026/05/ai-use-businesses.html" target="_blank" rel="noopener">U.S. Census Bureau</a>, May 2026.</p>
+    <div class="tool">
+    <div class="tool-h"><span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16a8 8 0 1 1 16 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M12 16l4-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="16" r="1.6" fill="currentColor"/></svg></span><div><b>AI Readiness Check</b><span>8 questions &middot; about 2 minutes &middot; instant results</span></div><span class="tool-tag">Free &middot; No sign-up</span></div>
+    <div class="tool-b">
     <form class="mcheck v2" id="aicheck"><div class="qgrid"><div class="qa"><p class="qa-h">Strategy and ownership</p><fieldset class="q"><legend>What are your AI efforts tied to?</legend><div class="seg"><label><input type="radio" name="q1" value="1"><span>Nothing yet</span></label><label><input type="radio" name="q1" value="2"><span>Individual experiments</span></label><label><input type="radio" name="q1" value="3"><span>A few business problems</span></label><label><input type="radio" name="q1" value="4"><span>Funded priorities, measured</span></label></div></fieldset><fieldset class="q"><legend>Who owns technology and AI direction?</legend><div class="seg"><label><input type="radio" name="q2" value="1"><span>No one clearly</span></label><label><input type="radio" name="q2" value="2"><span>IT or a provider, day to day</span></label><label><input type="radio" name="q2" value="3"><span>An executive, part-time</span></label><label><input type="radio" name="q2" value="4"><span>An executive, with a roadmap</span></label></div></fieldset></div><div class="qa"><p class="qa-h">Data and systems</p><fieldset class="q"><legend>How connected are your core systems?</legend><div class="seg"><label><input type="radio" name="q3" value="1"><span>Mostly spreadsheets</span></label><label><input type="radio" name="q3" value="2"><span>A few integrations</span></label><label><input type="radio" name="q3" value="3"><span>Core systems integrated</span></label><label><input type="radio" name="q3" value="4"><span>One source of truth</span></label></div></fieldset><fieldset class="q"><legend>How much do leaders trust the numbers?</legend><div class="seg"><label><input type="radio" name="q4" value="1"><span>We argue about them</span></label><label><input type="radio" name="q4" value="2"><span>Clean in places</span></label><label><input type="radio" name="q4" value="3"><span>Clean, with owners</span></label><label><input type="radio" name="q4" value="4"><span>Managed as an asset</span></label></div></fieldset></div><div class="qa"><p class="qa-h">Governance and risk</p><fieldset class="q"><legend>Do you know what company data goes into AI tools?</legend><div class="seg"><label><input type="radio" name="q5" value="1"><span>No idea</span></label><label><input type="radio" name="q5" value="2"><span>We suspect it happens</span></label><label><input type="radio" name="q5" value="3"><span>Approved tools, basic rules</span></label><label><input type="radio" name="q5" value="4"><span>Controlled and monitored</span></label></div></fieldset><fieldset class="q"><legend>How are new software and AI vendors vetted?</legend><div class="seg"><label><input type="radio" name="q6" value="1"><span>Whoever buys it decides</span></label><label><input type="radio" name="q6" value="2"><span>IT looks when asked</span></label><label><input type="radio" name="q6" value="3"><span>Standard review</span></label><label><input type="radio" name="q6" value="4"><span>Review plus data terms in contracts</span></label></div></fieldset></div><div class="qa"><p class="qa-h">People and process</p><fieldset class="q"><legend>Are key workflows documented before you automate?</legend><div class="seg"><label><input type="radio" name="q7" value="1"><span>Rarely</span></label><label><input type="radio" name="q7" value="2"><span>Some</span></label><label><input type="radio" name="q7" value="3"><span>Most core ones</span></label><label><input type="radio" name="q7" value="4"><span>Documented and measured</span></label></div></fieldset><fieldset class="q"><legend>How ready is your team to work with AI?</legend><div class="seg"><label><input type="radio" name="q8" value="1"><span>Little awareness</span></label><label><input type="radio" name="q8" value="2"><span>A few enthusiasts</span></label><label><input type="radio" name="q8" value="3"><span>Key roles trained</span></label><label><input type="radio" name="q8" value="4"><span>Confident, with time to learn</span></label></div></fieldset></div></div>
       <button class="btn" type="submit">See where I stand</button>
       <p class="err" id="aierr" hidden>Answer all eight questions to see your results.</p>
     </form>
     <div class="airesult" id="airesult" hidden tabindex="-1"></div>
+    </div></div>
   </div></section>
 
   <section class="band mist"><div class="wrap">
@@ -788,7 +826,7 @@ main h3{font-size:1.1rem!important}
       <div class="card"><h3>AI board cheat sheet</h3><p>Ten questions directors should ask management, with good answers and red flags. Two pages, ready for a board packet.</p><p class="dl"><a href="/downloads/Platte-Point-AI-Board-Cheat-Sheet.pdf" download>PDF</a></p></div>
       <div class="card"><h3>10 questions before you turn on any AI tool</h3><p>What to ask a vendor about your data, security, real cost, and exit before you sign. Included in the policy template (Appendix B).</p><p class="dl"><a href="/downloads/Platte-Point-AI-Acceptable-Use-Policy-Template.pdf" download>PDF</a></p></div>
     </div>
-    <p class="tools-note">Templates for discussion only. Not legal advice. Provided as is, without warranty. Review with your own counsel before you adopt them.</p>
+    <p class="tools-note">New to AI policies? Read <a href="/insights/ai-policy-one-page-fix">the five rules every AI policy needs</a>. Templates for discussion only. Not legal advice. Provided as is, without warranty. Review with your own counsel before you adopt them.</p>
   </div></section>
   <section class="band faqband"><div class="wrap"><div class="head"><p class="label">Questions</p><h2>Common AI questions.</h2></div><div class="faq"><details><summary><span>How do I know if my company is behind on AI?</span><span class="tog">Answer</span></summary><p>Being behind rarely means missing the latest tools. It usually means people use AI without rules, no one owns it, and the data isn't ready. The two-minute check above shows where you stand in four areas and what to fix first.</p></details><details><summary><span>Where should a company start with AI?</span><span class="tog">Answer</span></summary><p>With guardrails: one executive owner, a short use policy, and an approved-tool list. Then everyday AI tools for quick wins, then AI on your own data once that data is clean and owned.</p></details><details><summary><span>Does my company need an AI policy?</span><span class="tog">Answer</span></summary><p>Yes, if anyone uses AI at work, and about 45% of U.S. workers already do. A short policy and an approved-tool list protect your data and set clear expectations. The free template above is a starting point to review with your attorney.</p></details><details><summary><span>Should we buy, build, or wait on AI?</span><span class="tog">Answer</span></summary><p>Buy for common tasks that off-the-shelf tools already do well. Build only when AI on your own data creates a real advantage. Wait when the tools are changing fast and the value isn't proven yet.</p></details></div></div></section>
   <section class="band mist"><div class="wrap" data-invite data-q="Facing an AI decision you can't afford to get wrong?"></div></section>
@@ -798,7 +836,7 @@ main h3{font-size:1.1rem!important}
 <footer class="site-foot">
   <div class="wrap fline">
     <span>© 2026 Platte Point Advisors</span>
-    <nav aria-label="Footer"><a href="/introduce">Make an introduction</a><a href="/why-platte-point">Why Platte Point</a><a href="/privacy">Privacy</a></nav>
+    <nav aria-label="Footer"><a href="/insights">Insights</a><a href="/introduce">Make an introduction</a><a href="/why-platte-point">Why Platte Point</a><a href="/privacy">Privacy</a></nav>
     <a class="li" href="https://www.linkedin.com/in/jack-martin-43013318/" target="_blank" rel="noopener" aria-label="Jack Martin on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4v11H3zm7 0h3.8v1.6h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.78 2.65 4.78 6.1v5.36h-4v-4.75c0-1.13-.02-2.59-1.58-2.59-1.58 0-1.82 1.23-1.82 2.5v4.84h-4z"/></svg></a>
   </div>
 </footer>
@@ -935,7 +973,7 @@ ac.addEventListener("submit",e=>{e.preventDefault();A={};
   TOUCHED=false;render(null);out.hidden=false;out.focus();});}
 
 document.querySelectorAll(".dd").forEach(d=>{d.addEventListener("click",e=>{if(e.target.closest("a")){d.classList.add("shut");document.activeElement&&document.activeElement.blur();}});d.addEventListener("mouseleave",()=>d.classList.remove("shut"));});
-const ROUTE={"home": "/", "services": "/how-i-help", "ai": "/ai", "about": "/about", "why-platte-point": "/why-platte-point", "contact": "/contact", "introduce": "/introduce", "privacy": "/privacy"},ALIAS=["fractional-cio", "start", "interim", "fractional", "advisory", "situations"];
+const ROUTE={"home": "/", "services": "/how-i-help", "ai": "/ai", "about": "/about", "why-platte-point": "/why-platte-point", "contact": "/contact", "introduce": "/introduce", "privacy": "/privacy", "insights": "/insights", "insight-ai-policy": "/insights/ai-policy-one-page-fix"},ALIAS=["fractional-cio", "start", "interim", "fractional", "advisory", "situations"];
 const pg=document.querySelector(".page"),id=pg.dataset.page;pg.classList.add("on");
 const h=location.hash.slice(1);
 if(id==="home"&&h){if(ROUTE[h])location.replace(ROUTE[h]);else if(ALIAS.includes(h))location.replace("/how-i-help#"+h);}

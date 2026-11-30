@@ -50,14 +50,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 h1,h2,h3{font-weight:700;line-height:1.12;letter-spacing:-.015em;margin:0;text-wrap:balance}
 p{margin:0}
 .wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,4vw);padding-right:max(16px,4vw)}
-.band{padding-block:clamp(52px,7vw,96px)}
+.band{padding-block:clamp(36px,4.6vw,64px)}
 .band.mist{background:var(--mist)}
 .band.deep{background:var(--bay);color:var(--bay-ink)}
 .label{font:600 .78rem/1.3 var(--head);color:var(--muted);letter-spacing:.02em}
 .deep .label{color:var(--bay-muted)}
 .lede{font-size:1.15rem;max-width:62ch}
 .muted{color:var(--muted)}
-.head{display:grid;gap:12px;max-width:780px;margin-bottom:36px}
+.head{display:grid;gap:10px;max-width:780px;margin-bottom:26px}
 .head h2{font-size:clamp(1.7rem,3.3vw,2.5rem)}
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--btn);color:var(--btn-ink);text-decoration:none;font-weight:600;font-size:.96rem;padding:13px 22px;border-radius:3px;border:0;cursor:pointer;min-height:44px}
 .btn:hover{filter:brightness(1.08)}
@@ -464,7 +464,7 @@ nav.main .dd-panel a:hover,nav.main .dd-panel a:focus-visible{background:#1F5C85
 
 /* page heads */
 .phead{background:var(--mist);border-bottom:1px solid var(--line)}
-.phead .wrap{padding-block:clamp(48px,7vw,88px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:center}
+.phead .wrap{padding-block:clamp(36px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:center}
 .phead h1{font-size:clamp(2rem,4.6vw,3.3rem);margin-top:12px}
 .phead .lede{margin-top:16px}
 .phead svg{width:100%;max-width:340px;justify-self:end;height:auto}
@@ -683,6 +683,40 @@ main h3{font-size:1.1rem!important}
 .faq .tog{font-size:.82rem;color:var(--link);font-weight:600;white-space:nowrap}
 .faq details[open] .tog::after{content:" \2191"}.faq details:not([open]) .tog::after{content:" \2193"}
 .faq details p{margin:0 0 18px!important;max-width:72ch;color:var(--muted)}
+
+/* AI check framed tool */
+.tool{max-width:1080px;border:1px solid #C9D6DF;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(22,58,79,.08);margin-top:8px}
+.tool-h{display:flex;align-items:center;gap:14px;padding:16px 22px;background:#163A4F;color:#F3EEE7}
+.tool-h b{display:block;font-size:1.08rem;letter-spacing:.01em}
+.tool-h div span{display:block;font-size:.84rem;color:#B9C6CE;margin-top:2px}
+.tool-ic{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;color:#F4A11E;flex:none}
+.tool-ic svg{width:22px;height:22px}
+.tool-tag{margin-left:auto;font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border:1px solid rgba(255,255,255,.35);border-radius:99px;color:#F3EEE7;white-space:nowrap}
+.tool-b{background:#E8F0F5;padding:20px}
+.tool-b .qa{background:#fff;border-color:#D3DEE5}
+.tool-b .airesult{margin-top:18px;max-width:none}
+@media (prefers-color-scheme:dark){.tool{border-color:#2B4A5E}.tool-b{background:#14303F}.tool-b .qa{background:var(--bg);border-color:#2B4A5E}}
+@media (max-width:560px){.tool-b{padding:12px}.tool-tag{display:none}.tool-h{padding:14px 16px}}
+
+/* Insights */
+.ins-list{display:grid;gap:16px;max-width:860px}
+.ins-card{display:block;padding:24px 26px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:inherit;transition:border-color .15s,box-shadow .15s,transform .15s}
+.ins-card:hover{border-color:var(--hover);box-shadow:0 8px 24px rgba(22,58,79,.1);transform:translateY(-2px)}
+.ins-card h2{font-size:1.35rem!important;margin:6px 0 8px}
+.ins-card p{color:var(--muted);margin:0}
+.ins-meta{font-size:.82rem;color:var(--muted);letter-spacing:.02em}
+.ins-more{display:inline-block;margin-top:12px;font-weight:600;color:var(--link)}
+.art-wrap{max-width:740px}
+.art h1{margin:8px 0 6px}
+.art-by{color:var(--muted);margin-bottom:24px!important}
+.art p,.art li{font-size:1.06rem;line-height:1.7}
+.art p{margin:0 0 16px!important}.art .ins-meta{margin-bottom:4px!important}.art-cta p{margin:0!important}
+.art h2{margin:34px 0 12px}
+.art ol{padding-left:1.3em;display:grid;gap:8px}
+.art-cta{margin:28px 0;padding:18px 22px;border-left:3px solid var(--red);background:var(--mist);border-radius:0 10px 10px 0}
+.art-cta ul{margin:6px 0 0;padding-left:1.2em}
+.art-bio{margin-top:28px!important;padding-top:18px;border-top:1px solid var(--line);font-size:.95rem!important;color:var(--muted)}
+.art-note{font-size:.85rem!important;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -754,7 +788,7 @@ main h3{font-size:1.1rem!important}
 <footer class="site-foot">
   <div class="wrap fline">
     <span>© 2026 Platte Point Advisors</span>
-    <nav aria-label="Footer"><a href="/introduce">Make an introduction</a><a href="/why-platte-point">Why Platte Point</a><a href="/privacy">Privacy</a></nav>
+    <nav aria-label="Footer"><a href="/insights">Insights</a><a href="/introduce">Make an introduction</a><a href="/why-platte-point">Why Platte Point</a><a href="/privacy">Privacy</a></nav>
     <a class="li" href="https://www.linkedin.com/in/jack-martin-43013318/" target="_blank" rel="noopener" aria-label="Jack Martin on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4v11H3zm7 0h3.8v1.6h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.78 2.65 4.78 6.1v5.36h-4v-4.75c0-1.13-.02-2.59-1.58-2.59-1.58 0-1.82 1.23-1.82 2.5v4.84h-4z"/></svg></a>
   </div>
 </footer>
@@ -891,7 +925,7 @@ ac.addEventListener("submit",e=>{e.preventDefault();A={};
   TOUCHED=false;render(null);out.hidden=false;out.focus();});}
 
 document.querySelectorAll(".dd").forEach(d=>{d.addEventListener("click",e=>{if(e.target.closest("a")){d.classList.add("shut");document.activeElement&&document.activeElement.blur();}});d.addEventListener("mouseleave",()=>d.classList.remove("shut"));});
-const ROUTE={"home": "/", "services": "/how-i-help", "ai": "/ai", "about": "/about", "why-platte-point": "/why-platte-point", "contact": "/contact", "introduce": "/introduce", "privacy": "/privacy"},ALIAS=["fractional-cio", "start", "interim", "fractional", "advisory", "situations"];
+const ROUTE={"home": "/", "services": "/how-i-help", "ai": "/ai", "about": "/about", "why-platte-point": "/why-platte-point", "contact": "/contact", "introduce": "/introduce", "privacy": "/privacy", "insights": "/insights", "insight-ai-policy": "/insights/ai-policy-one-page-fix"},ALIAS=["fractional-cio", "start", "interim", "fractional", "advisory", "situations"];
 const pg=document.querySelector(".page"),id=pg.dataset.page;pg.classList.add("on");
 const h=location.hash.slice(1);
 if(id==="home"&&h){if(ROUTE[h])location.replace(ROUTE[h]);else if(ALIAS.includes(h))location.replace("/how-i-help#"+h);}

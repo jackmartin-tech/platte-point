@@ -10,7 +10,7 @@ An AI playbook for owners and leadership teams
 
 Where you stand, where to start, and what to buy, build, or wait on. In plain English.
 
-AI readiness check · 8 questions · about 2 minutes
+Free AI readiness check
 
 ## Am I behind?
 
@@ -23,6 +23,10 @@ Every leadership team is asking. This check skips the hype and looks at what act
 **37%**of firms with 250+ employees do.
 
 Your people are likely ahead of your policy. Sources: [St. Louis Fed](https://www.stlouisfed.org/on-the-economy/2026/sep/what-work-does-generative-ai-do), May 2026; [U.S. Census Bureau](https://census.gov/library/stories/2026/05/ai-use-businesses.html), May 2026.
+
+**AI Readiness Check**8 questions · about 2 minutes · instant results
+
+Free · No sign-up
 
 Hype vs. reality
 
@@ -146,7 +150,7 @@ What to ask a vendor about your data, security, real cost, and exit before you s
 
 [PDF](/downloads/Platte-Point-AI-Acceptable-Use-Policy-Template.pdf)
 
-Templates for discussion only. Not legal advice. Provided as is, without warranty. Review with your own counsel before you adopt them.
+New to AI policies? Read [the five rules every AI policy needs](/insights/ai-policy-one-page-fix). Templates for discussion only. Not legal advice. Provided as is, without warranty. Review with your own counsel before you adopt them.
 
 Questions
 

@@ -13,6 +13,9 @@ Jack Martin has 38 years in technology and 13 years on the executive team as CIO
 ## AI
 - [AI readiness check](https://www.plattepointadvisors.com/ai): a free two-minute check that shows a company's AI stage, weakest area, and a 90-day plan.
 
+## Insights
+- [Your people are already using AI. Here's the one-page fix.](https://www.plattepointadvisors.com/insights/ai-policy-one-page-fix): five rules every AI policy needs.
+
 ## Pages
 - [About Jack Martin](https://www.plattepointadvisors.com/about)
 - [Contact](https://www.plattepointadvisors.com/contact)

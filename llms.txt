@@ -16,3 +16,7 @@ Jack Martin has 38 years in technology and 13 years on the executive team as CIO
 ## Pages
 - [About Jack Martin](https://www.plattepointadvisors.com/about)
 - [Contact](https://www.plattepointadvisors.com/contact)
+
+## Plain-text versions
+- [Full site text](https://www.plattepointadvisors.com/llms-full.txt)
+- [Home](https://www.plattepointadvisors.com/md/index.md) · [How I Help](https://www.plattepointadvisors.com/md/how-i-help.md) · [AI](https://www.plattepointadvisors.com/md/ai.md) · [About](https://www.plattepointadvisors.com/md/about.md)

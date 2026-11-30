@@ -4,8 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Platte Point Advisors | Fractional and Interim CIO</title>
-<meta name="description" content="Fractional and interim CIO and executive technology advisor for owners and leadership teams. Clear direction, sound advice on AI, major vendor contracts, and transitions. Based in Traverse City, Michigan; serving clients nationally.">
-<link rel="icon" type="image/svg+xml" href="images/logo-mark.svg">
+<meta name="description" content="Fractional and interim CIO and executive technology advisor for owners and leadership teams. Clear direction on AI, major vendor contracts, and transitions. Based in Traverse City, Michigan; serving clients nationally.">
+<link rel="canonical" href="https://plattepointadvisors.com/">
+<link rel="icon" type="image/svg+xml" href="/images/logo-mark.svg">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Platte Point Advisors">
+<meta property="og:title" content="Platte Point Advisors | Fractional and Interim CIO"><meta property="og:description" content="Fractional and interim CIO and executive technology advisor for owners and leadership teams. Clear direction on AI, major vendor contracts, and transitions. Based in Traverse City, Michigan; serving clients nationally.">
+<meta property="og:url" content="https://plattepointadvisors.com/"><meta property="og:image" content="https://plattepointadvisors.com/images/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Platte Point Advisors", "url": "https://plattepointadvisors.com/", "logo": "https://plattepointadvisors.com/images/logo-mark.svg", "image": "https://plattepointadvisors.com/images/og-image.png", "description": "Fractional and interim CIO and executive technology advisor for owners and leadership teams. Clear direction on AI, major vendor contracts, and transitions. Based in Traverse City, Michigan; serving clients nationally.", "telephone": "+1-810-252-8848", "areaServed": {"@type": "Country", "name": "United States"}, "address": {"@type": "PostalAddress", "addressLocality": "Traverse City", "addressRegion": "MI", "addressCountry": "US"}, "founder": {"@type": "Person", "name": "Jack Martin", "jobTitle": "Fractional and Interim CIO", "sameAs": ["https://www.linkedin.com/in/jack-martin-43013318/"]}, "sameAs": ["https://www.linkedin.com/in/jack-martin-43013318/"], "knowsAbout": ["Fractional CIO", "Interim CIO", "AI strategy", "AI governance", "IT vendor management", "Technology integration in mergers and acquisitions"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap">
@@ -223,6 +230,199 @@ nav.main .btn[aria-current]{color:#fff;box-shadow:none}
 details .ans p+p{margin-top:8px}
 .privacy h2{font-size:1.25rem;margin-top:28px}
 .privacy{max-width:70ch}
+.offers.four .eng{display:flex;flex-direction:column;gap:8px;padding:24px}
+.offers.four .eng p{flex:1}
+
+/* interaction: hover contrast, rounded corners */
+:root{--hover:#163A4F;--hover-ink:#fff;--link-hover:#163A4F}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--hover:#24506B;--link-hover:#FFFFFF}}
+:root[data-theme="dark"]{--hover:#24506B;--link-hover:#FFFFFF}
+a{transition:color .15s ease}
+a:hover{color:var(--link-hover);text-decoration-thickness:2px}
+nav.main a:not(.btn):hover{color:var(--link-hover);box-shadow:inset 0 -2px 0 var(--link-hover)}
+.btn{border-radius:10px;transition:background-color .15s ease,color .15s ease,transform .15s ease,box-shadow .15s ease}
+.btn:hover,.btn:focus-visible{background:var(--hover);color:var(--hover-ink);filter:none;transform:translateY(-1px);box-shadow:0 6px 16px rgba(22,58,79,.25)}
+.btn.ghost:hover{border-color:var(--hover)}
+.band.deep .btn:hover,.hero .btn:hover{background:#fff;color:#163A4F}
+.eng{border-radius:14px;transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease}
+.eng:hover,.eng:focus-visible{background:var(--hover);border-color:var(--hover);color:var(--hover-ink);transform:translateY(-4px);box-shadow:0 14px 30px rgba(22,58,79,.22)}
+.eng:hover .k,.eng:hover .t,.eng:focus-visible .k{color:rgba(255,255,255,.78)}
+.offers.four .eng{gap:8px;padding:26px 24px}
+.eng .ic{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:#FFF1DE;margin-bottom:8px;transition:background-color .18s ease}
+.eng .ic svg{width:44px;height:44px}
+.eng:hover .ic{background:#fff}
+@media (prefers-reduced-motion:reduce){.eng:hover,.btn:hover{transform:none}}
+
+.offers.four .eng{position:relative}
+.four-cta{margin-top:28px;text-align:center;font-weight:600}
+@media (max-width:640px){
+  .offers.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .offers.four .eng{padding:18px 12px;align-items:center;text-align:center;gap:10px}
+  .offers.four .eng .k,.offers.four .eng p{display:none}
+  .offers.four .eng h3{font-size:1rem}
+  .offers.four .eng .ic{width:60px;height:60px;margin:0}
+  .offers.four .eng .ic svg{width:36px;height:36px}
+}
+
+/* nav dropdown */
+.dd{position:relative;display:flex;align-items:center}
+.dd-top::after{content:"";display:inline-block;width:6px;height:6px;margin-left:7px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:translateY(-3px) rotate(45deg)}
+.dd-panel{position:absolute;top:100%;left:-12px;margin-top:12px;min-width:240px;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 34px rgba(22,58,79,.16);padding:8px;display:none;flex-direction:column;z-index:40}
+.dd-panel::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+.dd:hover .dd-panel,.dd:focus-within .dd-panel{display:flex}
+nav.main .dd-panel a{padding:10px 12px;border-radius:8px;box-shadow:none!important}
+nav.main .dd-panel a:hover,nav.main .dd-panel a:focus-visible{background:#1F5C85;color:#fff;box-shadow:none}
+@media (min-width:901px){.dd.shut .dd-panel{display:none!important}}
+@media (max-width:900px){
+  .dd{flex-direction:column;align-items:flex-start;width:100%}
+  .dd-top::after{display:none}
+  .dd-panel{position:static;display:flex;border:0;box-shadow:none;padding:6px 0 0 14px;margin:0;min-width:0;background:none}
+  nav.main .dd-panel a{padding:7px 0;font-size:.9rem;color:var(--muted)}
+}
+/* pillar icons: single-color line */
+.eng .ic{background:var(--mist);border:1px solid var(--line);color:var(--ink)}
+.eng:hover .ic,.eng:focus-visible .ic{background:#fff;border-color:#fff;color:#163A4F}
+.mail-help{text-align:center;margin-top:10px;color:var(--muted);font-size:.92rem}
+.mail-help .sel{font-weight:600;color:var(--ink);margin-left:4px}
+.mail-help .copy{margin-left:8px}
+
+/* email-style contact form */
+.mail{margin-top:28px;max-width:680px;border:1px solid var(--line);border-radius:14px;background:var(--bg);box-shadow:0 10px 30px rgba(22,58,79,.08);overflow:hidden}
+.mail-bar{background:var(--mist);padding:12px 18px;font-weight:600;font-size:.92rem;border-bottom:1px solid var(--line)}
+.mrow{display:flex;align-items:center;gap:12px;padding:0 18px;border-bottom:1px solid var(--line);min-height:50px}
+.mrow .ml{color:var(--muted);font-size:.92rem;width:88px;flex:none}
+.mrow .to{font-weight:500}
+.mrow input{flex:1 1 160px;border:0;background:transparent;font:inherit;color:var(--ink);padding:12px 0;min-height:48px}
+.mrow input:focus,.mail textarea:focus{outline:none}
+.mrow:focus-within{box-shadow:inset 3px 0 0 var(--rule)}
+.mail textarea{display:block;width:100%;border:0;background:transparent;font:inherit;color:var(--ink);padding:16px 18px;resize:vertical;min-height:180px}
+.mail-foot{padding:12px 18px 18px;display:flex;justify-content:flex-start}
+.mail .err{padding:0 18px}
+.mail .sent{margin:0;padding:28px;border-left:0}
+.nextsteps{margin:14px 0 10px;padding-left:1.2em;display:grid;gap:8px}
+.mailform .hp{position:absolute;left:-9999px}
+.mrow .addr{color:var(--muted);font-weight:400}
+@media (max-width:560px){.mrow .addr{display:none}.mrow .ml{width:82px}}
+.invite.short{grid-template-columns:1fr auto;align-items:center}
+@media (max-width:820px){.invite.short{grid-template-columns:1fr}}
+.promise{background:var(--bay);color:var(--bay-ink);padding:22px 0}
+.promise ul{list-style:none;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.promise li{border-left:2px solid var(--gold);padding-left:14px;font-size:.98rem}
+.promise b{color:#fff}
+@media (max-width:820px){.promise ul{grid-template-columns:1fr;gap:10px}}
+.triad .job h3{font-size:1.15rem}
+.mail-foot .btn{background:#163A4F}
+.mail-foot .btn:hover{background:#0F2A3A}
+.mopts{border:0;margin:0;padding:14px 18px;border-top:1px solid var(--line);display:grid;gap:8px}
+.mopts legend{font-weight:600;font-size:.92rem;padding:0;margin-bottom:6px}
+.mopts .opt{display:flex;gap:10px;align-items:center}
+.mopts .opt input{accent-color:var(--red);width:18px;height:18px}
+.site-foot{background:#163A4F;color:#C9D5DC;border:0;padding:56px 0 0;font-size:.95rem}
+.site-foot a{color:#fff;text-decoration:none}
+.site-foot a:hover{color:#F4A41F;text-decoration:underline}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;padding-bottom:40px}
+.fgrid nav{display:flex;flex-direction:column;gap:10px}
+.fgrid h2{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:#9FB3BF;font-weight:600;margin-bottom:4px}
+.fbrand .brand{display:flex;gap:12px;align-items:center;color:#fff}
+.fbrand .brand b{display:block;font-size:1.05rem}
+.fbrand .brand i{color:#C9D5DC;font-size:.95rem}
+.fbrand .li{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,.1);margin-top:18px}
+.fbrand .li:hover{background:#F4A41F;color:#163A4F}
+.fbottom{display:flex;justify-content:space-between;gap:16px;border-top:1px solid rgba(255,255,255,.15);padding-top:18px;padding-bottom:26px;font-size:.88rem}
+@media (max-width:820px){.fgrid{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}}
+/* AI readiness check */
+.aicheck{display:grid;gap:12px;max-width:820px}
+.aicheck .q{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.aicheck legend{float:left;font-weight:500;max-width:52ch;padding:0}
+.aicheck .qo{display:flex;gap:6px}
+.aicheck .qo label{position:relative}
+.aicheck .qo input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.aicheck .qo label{display:inline-grid;place-items:center;min-width:72px;min-height:40px;border:1px solid var(--line);border-radius:999px;font-size:.92rem;font-weight:600;cursor:pointer;transition:background-color .15s,color .15s}
+.aicheck .qo label:hover{border-color:var(--hover)}
+.aicheck .qo label:has(input:checked){background:var(--hover);color:#fff;border-color:var(--hover)}
+.aicheck .qo label:has(input:focus-visible){outline:2px solid var(--rule);outline-offset:2px}
+.aicheck .btn{justify-self:start;margin-top:8px}
+.airesult{margin-top:24px;max-width:820px;border-radius:14px;background:var(--bay);color:var(--bay-ink);padding:28px}
+.airesult h3{font-size:1.5rem;color:#fff}
+.airesult .score{color:var(--gold);font-weight:700}
+.airesult p{margin-top:10px}
+.airesult .btn{margin-top:18px;background:#fff;color:#163A4F}
+.plain{margin:0;display:grid;gap:18px;max-width:72ch}
+.plain div{border-left:2px solid var(--rule);padding-left:16px}
+.plain dt{font-weight:700}
+.plain dd{margin:4px 0 0}
+.rq{color:var(--red);margin-left:2px}
+.mail-foot{align-items:center;gap:14px}
+.rqnote{font-size:.85rem;color:var(--muted)}
+/* maturity check */
+.mcheck{display:grid;gap:14px;max-width:900px}
+.mq{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0}
+.mq legend{font-weight:700;padding:0 6px;display:flex;align-items:center;gap:10px}
+.mq .n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--mist);border:1px solid var(--line);font-size:.8rem}
+.mo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}
+.mo label{position:relative;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.9rem;line-height:1.35;cursor:pointer;transition:background-color .15s,color .15s,border-color .15s}
+.mo label:hover{border-color:var(--hover)}
+.mo input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.mo label.on,.mo label:has(input:checked){background:var(--hover);color:#fff;border-color:var(--hover)}
+.mo label:has(input:focus-visible){outline:2px solid var(--rule);outline-offset:2px}
+@media (max-width:820px){.mo{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.mo{grid-template-columns:1fr}}
+.mcheck .btn{justify-self:start;margin-top:6px}
+.airesult .bars{display:grid;gap:8px;margin-top:18px}
+.airesult .bar{display:grid;grid-template-columns:110px 1fr 56px;gap:12px;align-items:center;font-size:.92rem}
+.airesult .bar i{height:10px;border-radius:99px;background:rgba(255,255,255,.15);overflow:hidden}
+.airesult .bar b{display:block;height:100%;background:var(--gold);border-radius:99px}
+.airesult .bar em{font-style:normal;color:var(--bay-muted)}
+.airesult .ws{margin-top:18px;font-weight:700;color:#fff}
+.airesult ul{margin:8px 0 0;padding-left:1.2em;display:grid;gap:6px}
+.site-foot{padding:18px 0}
+.fline{display:flex;align-items:center;gap:10px 28px;flex-wrap:wrap;font-size:.9rem}
+.fline nav{display:flex;gap:8px 22px;flex-wrap:wrap;flex:1}
+.fline .li{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.1);margin:0}
+.fline .li:hover{background:#F4A41F;color:#163A4F}
+.setby{margin-top:16px;max-width:60ch;padding:12px 16px;border-left:3px solid var(--rule);background:var(--bg);border-radius:0 10px 10px 0}
+.pillar .pih{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:start;max-width:860px}
+.pillar .pih p{margin-top:10px;max-width:64ch}
+.pillar .pih h2{margin-top:6px}
+.ic.big{display:grid;place-items:center;width:88px;height:88px;border-radius:50%;background:var(--mist);border:1px solid var(--line);color:var(--ink)}
+.band.mist .ic.big{background:var(--bg)}
+.ic.big svg{width:52px;height:52px}
+.facts{margin:28px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:980px}
+.facts div{border-top:2px solid var(--rule);padding-top:10px}
+.facts dt{font-size:.82rem;font-weight:600;color:var(--muted)}
+.facts dd{margin:4px 0 0}
+@media (max-width:720px){.pillar .pih{grid-template-columns:1fr}.ic.big{width:72px;height:72px}.facts{grid-template-columns:1fr}}
+/* compact maturity check */
+.mcheck{display:grid;gap:10px;max-width:980px}
+.mr{border:0;margin:0;padding:0;display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:center}
+.mr legend{float:left;font-weight:600;font-size:.95rem;padding:0;width:120px}
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg label{position:relative;padding:9px 10px;font-size:.84rem;line-height:1.25;text-align:center;cursor:pointer;border-left:1px solid var(--line);transition:background-color .15s,color .15s}
+.seg label:first-child{border-left:0}
+.seg label:hover{background:var(--mist)}
+.seg input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.seg label:has(input:checked){background:var(--hover);color:#fff}
+.seg label:has(input:focus-visible){outline:2px solid var(--rule);outline-offset:-2px}
+@media (max-width:720px){.mr{grid-template-columns:1fr;gap:6px}.mr legend{width:auto}.seg{grid-template-columns:1fr 1fr}.seg label:nth-child(3){border-left:0}.seg label:nth-child(n+3){border-top:1px solid var(--line)}}
+.track{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:14px 0 4px}
+.track span{padding:8px 6px;text-align:center;font-size:.82rem;border-radius:6px;background:rgba(255,255,255,.1);color:var(--bay-muted)}
+.track span.on{background:var(--gold);color:#163A4F;font-weight:700}
+.chart{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:20px;align-items:end}
+.chart .col{display:grid;gap:6px;justify-items:center;text-align:center;font-size:.8rem;color:var(--bay-muted)}
+.chart i{display:flex;align-items:flex-end;width:100%;max-width:56px;height:110px;background:rgba(255,255,255,.1);border-radius:8px 8px 0 0;overflow:hidden}
+.chart b{display:block;width:100%;background:var(--gold)}
+.airesult .score b{color:#fff}
+/* AI ladder */
+.ladder{list-style:none;margin:0;padding:0;display:grid;gap:8px;justify-items:center}
+.ladder li{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 18px;width:100%}
+.ladder .lv5{max-width:60%}.ladder .lv4{max-width:70%}.ladder .lv3{max-width:80%}.ladder .lv2{max-width:90%}.ladder .lv1{max-width:100%;border-color:var(--rule);box-shadow:inset 4px 0 0 var(--rule)}
+.ladder .lvn{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--hover);color:#fff;font-weight:700}
+.ladder b{font-size:1.02rem}
+.ladder p{font-size:.92rem;margin-top:2px}
+.ladder .lvr{color:var(--muted)}
+@media (max-width:720px){.ladder li{max-width:100%!important}}
+.tools .card{border-style:dashed}
+@media (max-width:640px){.fline{justify-content:space-between}.fline nav{order:-1;flex:1 1 100%;gap:6px 18px}.fline nav a{white-space:nowrap}}
 /* stats */
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 40px;margin-top:36px}
 .stat{display:grid;gap:6px;border-left:2px solid var(--gold);padding-left:18px}
@@ -347,6 +547,133 @@ ul.ticks li::before{content:"";position:absolute;left:0;top:.62em;width:10px;hei
 footer{border-top:1px solid var(--line);padding-block:36px 48px;font-size:.9rem;color:var(--muted)}
 .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .foot .t{font-family:var(--quote);font-style:italic;font-size:1.08rem;color:var(--ink)}
+
+/* unified type scale */
+main h1:not(.hero h1){font-size:clamp(1.8rem,3vw,2.35rem)!important}
+.hero h1{font-size:clamp(2rem,3.4vw,2.9rem)!important}
+main h2{font-size:clamp(1.4rem,2.3vw,1.8rem)!important}
+main h3{font-size:1.1rem!important}
+.offers.four .eng h3{font-size:1.1rem!important}
+.airesult h3{font-size:1.3rem!important}
+.ladder b{font-size:1.02rem}
+
+/* AI stairs */
+.stairs{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:stretch}
+.st{display:flex;flex-direction:column;gap:6px;background:var(--bg);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:12px;padding:16px 16px 14px}
+.st1{--c:#D63C2D;margin-top:128px}.st2{--c:#EF6A30;margin-top:96px}.st3{--c:#F4A11E;margin-top:64px}.st4{--c:#2F78A8;margin-top:32px}.st5{--c:#163A4F}
+.st .stn{font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.st b{font-size:1.02rem;line-height:1.25}
+.st p{font-size:.88rem;margin:0}
+.st .lvr{color:var(--muted)}
+.st .stg{margin-top:auto;padding-top:8px;font-size:.78rem;font-weight:600;color:var(--ink)}
+.st .stg::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c);margin-right:6px}
+@media (max-width:900px){.stairs{grid-template-columns:1fr}.st{margin-top:0!important;border-top-width:1px;border-left:5px solid var(--c)}}
+/* AI result: horizontal bars + targets */
+.hb{display:grid;gap:9px;margin-top:20px;max-width:580px}
+.hb .r{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:center;font-size:.86rem}
+.hb .r>span{color:var(--bay-muted)}
+.hb .t{position:relative;height:14px;border-radius:99px;background:rgba(255,255,255,.1);background-image:linear-gradient(90deg,transparent calc(25% - 1px),rgba(255,255,255,.18) 0,rgba(255,255,255,.18) 25%,transparent 0,transparent calc(50% - 1px),rgba(255,255,255,.18) 0,rgba(255,255,255,.18) 50%,transparent 0,transparent calc(75% - 1px),rgba(255,255,255,.18) 0,rgba(255,255,255,.18) 75%,transparent 0)}
+.hb .t b{position:absolute;left:0;top:0;bottom:0;border-radius:99px;transition:width .35s}
+.hb .t s{position:absolute;top:-4px;bottom:-4px;width:0;border-left:2px dashed #fff;text-decoration:none}
+.hb .r.gap>span{color:#fff;font-weight:600}
+.hb .ax{display:grid;grid-template-columns:92px repeat(4,1fr);gap:0 12px;font-size:.72rem;color:var(--bay-muted)}
+.hb .ax em{font-style:normal;text-align:right}
+.lg{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px;font-size:.78rem;color:var(--bay-muted)}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.track button{font:inherit;padding:8px 6px;text-align:center;font-size:.82rem;border-radius:6px;background:rgba(255,255,255,.1);color:var(--bay-ink);border:1px solid transparent;cursor:pointer;transition:background-color .15s}
+.track button:hover{background:rgba(255,255,255,.2)}
+.track button.on{background:var(--gold);color:#163A4F;font-weight:700}
+.track button.tg{border-color:#fff;background:rgba(255,255,255,.16);font-weight:600}
+.trk-hint{font-size:.8rem;color:var(--bay-muted);margin-top:6px!important}
+.airesult .ainext{margin-top:20px;padding-top:14px;border-top:1px solid rgba(255,255,255,.15);font-size:.92rem}
+.airesult .ainext a{color:var(--gold);font-weight:600}
+.airesult .ainext a:hover{color:#fff}
+@media (max-width:560px){.hb .r{grid-template-columns:84px 1fr}.hb .ax{display:none}.track{grid-template-columns:1fr 1fr}}
+
+/* AI check v2 */
+.mcheck.v2{max-width:1080px;gap:14px}
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.qa{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;gap:12px}
+.qa-h{margin:0;font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--deep-red)}
+.mcheck.v2 .q{border:0;margin:0;padding:0;display:grid;gap:6px}
+.mcheck.v2 .q legend{padding:0;font-weight:600;font-size:.93rem;margin-bottom:6px}
+.mcheck.v2 .seg label{font-size:.8rem;padding:8px 6px}
+@media (max-width:860px){.qgrid{grid-template-columns:1fr}}
+@media (max-width:520px){.mcheck.v2 .seg{grid-template-columns:1fr 1fr}.mcheck.v2 .seg label:nth-child(3){border-left:0}.mcheck.v2 .seg label:nth-child(n+3){border-top:1px solid var(--line)}}
+.airesult.v2{max-width:860px;font-variant-numeric:tabular-nums}
+.ai-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.ai-idx{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:2.4rem;line-height:1;color:#fff;font-weight:600;letter-spacing:-.02em}
+.ai-idx small{font-size:.9rem;color:var(--bay-muted);font-weight:400;margin-left:4px}
+.ai-cap{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--bay-muted);margin:0 0 6px!important}
+.meters{display:grid;gap:12px;margin-top:22px;padding:16px 18px;border:1px solid rgba(255,255,255,.12);border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0));background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:16px 16px}
+.mtr{display:grid;grid-template-columns:290px 1fr 44px;gap:14px;align-items:center;font-size:.84rem}
+.mtr .nm{color:var(--bay-ink);white-space:nowrap;min-width:180px}
+.mtr.low .nm{color:#fff;font-weight:600}
+.mtr .nm em{font-style:normal;display:inline-block;margin-left:8px;padding:1px 7px;border-radius:99px;font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;background:rgba(244,164,31,.18);color:var(--gold);border:1px solid rgba(244,164,31,.45)}
+.cells{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;max-width:360px}
+.cells i{height:8px;border-radius:2px;background:rgba(255,255,255,.09)}
+.cells i.on{background:var(--c);box-shadow:0 0 8px var(--c)}
+.cells i.tg{background:transparent;outline:1px dashed rgba(255,255,255,.75);outline-offset:-1px}
+.mtr .v{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--bay-muted);text-align:right;font-size:.8rem}
+.plan90{margin-top:22px;padding:18px 20px;border-radius:12px;background:rgba(255,255,255,.06);border-left:3px solid var(--gold)}
+.plan90 .why{color:var(--bay-muted);margin-top:4px!important}
+.plan90 ol{margin:10px 0 0;padding-left:1.3em;display:grid;gap:6px}
+.ai-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.ai-actions button{font:inherit;font-size:.86rem;padding:9px 14px;border-radius:8px;cursor:pointer;background:transparent;color:var(--bay-ink);border:1px solid rgba(255,255,255,.3);transition:background-color .15s}
+.ai-actions button:hover{background:rgba(255,255,255,.12)}
+.ai-send{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;margin-top:12px}
+.ai-send input{font:inherit;font-size:.88rem;padding:9px 11px;border-radius:8px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:#fff}
+.ai-send input::placeholder{color:var(--bay-muted)}
+.ai-send button{font:inherit;font-size:.88rem;padding:9px 14px;border-radius:8px;border:0;background:var(--gold);color:#163A4F;font-weight:700;cursor:pointer}
+.ai-send-note{font-size:.78rem;color:var(--bay-muted);margin-top:6px!important}
+@media (max-width:600px){.mtr{grid-template-columns:1fr 40px}.mtr .cells{grid-column:1/-1;grid-row:2;max-width:none}.ai-send{grid-template-columns:1fr}}
+
+/* AI v2.1: target line, gap fill, stage nudge */
+.cells{position:relative}
+.cells i.tg{outline:0;background:repeating-linear-gradient(135deg,rgba(140,200,236,.95) 0 3px,rgba(140,200,236,.35) 3px 6px);box-shadow:0 0 6px rgba(140,200,236,.45)}
+.tline{position:absolute;top:-14px;bottom:-14px;width:0;border-left:2px solid #fff;box-shadow:0 0 8px rgba(255,255,255,.6);pointer-events:none}
+.tline span{position:absolute;bottom:100%;left:-1px;transform:translateX(-50%);margin-bottom:4px;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:#fff;white-space:nowrap;background:#163A4F;padding:1px 6px;border-radius:4px;border:1px solid rgba(255,255,255,.5)}
+.meters{padding-top:26px}
+.mtr.gap .nm{color:#fff;font-weight:600}
+.mtr.met .nm{color:var(--bay-muted)}
+.mtr .nm em.ok{background:rgba(140,200,236,.14);color:#8CC8EC;border-color:rgba(140,200,236,.45)}
+.track button{border:1px solid rgba(255,255,255,.2);transition:background-color .15s,border-color .15s,transform .15s,color .15s}
+.track button:not(.on):hover{background:rgba(255,255,255,.26);border-color:rgba(255,255,255,.7);color:#fff;transform:translateY(-1px)}
+.track button.tg{border-color:#8CC8EC;background:rgba(140,200,236,.2);color:#fff}
+.track button.nx{animation:nudge 1.3s ease-in-out .8s 3}
+@keyframes nudge{0%,100%{box-shadow:0 0 0 0 rgba(140,200,236,0);border-color:rgba(255,255,255,.2)}50%{box-shadow:0 0 0 4px rgba(140,200,236,.35);border-color:#8CC8EC}}
+@media (prefers-reduced-motion:reduce){.track button.nx{animation:none;border-color:#8CC8EC}}
+
+@media (max-width:600px){.tline{top:-4px;bottom:-4px}.tline span{display:none}.meters{padding-top:16px}}
+.whynow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:1080px;margin:0 0 18px}
+.whynow div{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg)}
+.whynow b{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:1.7rem;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
+.whynow span{display:block;font-size:.86rem;color:var(--muted);margin-top:4px}
+.whynow-src{font-size:.74rem;color:var(--muted);margin:-8px 0 20px!important}
+@media (max-width:700px){.whynow{grid-template-columns:1fr}}
+
+/* mobile menu polish */
+@media (max-width:900px){
+  .menu{border-radius:10px;font-weight:600}
+  .menu[aria-expanded="true"]{background:var(--mist);border-color:var(--ink)}
+  nav.main{gap:0;padding:8px max(16px,4vw) 20px;box-shadow:0 18px 30px rgba(22,58,79,.14);max-height:calc(100vh - 80px);overflow-y:auto}
+  nav.main>a:not(.btn),nav.main .dd-top{display:block;width:100%;padding:14px 0;font-size:1.05rem;font-weight:600;border-bottom:1px solid var(--line);box-shadow:none!important}
+  nav.main .dd{border-bottom:1px solid var(--line)}
+  nav.main .dd .dd-top{border-bottom:0;padding-bottom:6px}
+  nav.main .dd-panel{padding:0 0 10px 0!important}
+  nav.main .dd-panel a{padding:9px 12px!important;font-size:.95rem;color:var(--ink)!important;border-left:2px solid var(--line);border-radius:0!important}
+  nav.main .dd-panel a:hover{background:var(--mist)!important;color:var(--ink)!important;border-left-color:#1F5C85}
+  nav.main a[aria-current="page"]{color:var(--link)}
+  nav.main .btn{margin-top:18px;width:100%;text-align:center;justify-content:center}
+}
+
+.fam-link{display:inline-block;margin-top:12px;font-weight:600;font-size:.92rem;color:var(--link)}
+.tools.live .card{border-style:solid;display:flex;flex-direction:column}
+.tools .dl{margin-top:auto!important;padding-top:14px;display:flex;gap:8px}
+.tools .dl a{display:inline-block;padding:7px 14px;border:1px solid var(--line);border-radius:8px;font-size:.86rem;font-weight:600;text-decoration:none;color:var(--ink);transition:background-color .15s,color .15s,border-color .15s}
+.tools .dl a::before{content:"\2193  "}
+.tools .dl a:hover{background:var(--hover);color:#fff;border-color:var(--hover)}
+.tools-note{font-size:.8rem;color:var(--muted);margin-top:14px!important;max-width:70ch}
 </style>
 </head>
 <body>
@@ -375,422 +702,110 @@ footer{border-top:1px solid var(--line);padding-block:36px 48px;font-size:.9rem;
 
 <header class="site">
   <div class="wrap bar">
-    <a class="brand" href="#home" aria-label="Platte Point Advisors home">
-      <img src="images/logo-mark.svg" alt="Platte Point Advisors logo: sunrise over Platte Bay">
+    <a class="brand" href="/" aria-label="Platte Point Advisors home">
+      <img src="/images/logo-mark.svg" alt="Platte Point Advisors logo: sunrise over Platte Bay">
       <span class="rule" aria-hidden="true"></span>
       <span><b>Platte Point Advisors</b><i class="quote">Clear direction. Sound advice.</i></span>
     </a>
     <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="main" id="nav" aria-label="Main">
-      <a href="#services">How I Help</a>
-      <a href="#ai">AI</a>
-      <a href="#about">About</a>
-      <a class="btn" href="#contact">Talk through a decision</a>
+      <div class="dd"><a href="/how-i-help" class="dd-top">How I Help</a>
+        <div class="dd-panel" aria-label="How I Help">
+          <a href="/how-i-help#start">Go-Forward Plan</a>
+          <a href="/how-i-help#interim">Interim CIO</a>
+          <a href="/how-i-help#fractional">Fractional CIO</a>
+          <a href="/how-i-help#advisory">Executive Advisory</a>
+          <a href="/ai">AI plans and budgets</a>
+          <a href="/how-i-help#situations">Situations I'm called in for</a>
+        </div>
+      </div>
+      <a href="/ai">AI</a>
+      <a href="/about">About</a>
+      <a class="btn" href="/contact">Talk through a decision</a>
     </nav>
   </div>
 </header>
 
 <main>
-<!-- ============ HOME ============ -->
-<section class="page" data-page="home">
+<section class="page on" data-page="home">
   <div class="hero">
-    <img class="scene" src="images/home-hero.jpg" alt="The sun on the Lake Michigan horizon, seen across the Platte River and the dunes at Platte Point" fetchpriority="high">
+    <img class="scene" src="/images/home-hero.jpg" alt="The sun on the Lake Michigan horizon, seen across the Platte River and the dunes at Platte Point" fetchpriority="high">
     <div class="shade" aria-hidden="true"></div>
     <div class="wrap">
-      <p class="label">Fractional and interim CIO · Serving clients nationally</p>
-      <h1>A seasoned CIO for companies that don't have one, or are between them.</h1>
-      <p class="sub">Executive technology leadership for owners and leadership teams, part-time or interim. Plus an independent second opinion on the big calls: AI, major vendor contracts, and transitions like a merger or new owners.</p>
-      <div class="acts"><a class="btn" href="#contact">Talk through your decision</a><span>30 minutes. No pitch deck.</span></div>
+      <p class="label">Fractional &amp; Interim CIO · Serving clients nationally</p>
+      <h1>Executive technology leadership, sized to what your business needs.</h1>
+      <p class="sub">From a clear go-forward plan to an interim or fractional CIO, I help owners and IT leaders get the big calls right: AI, vendor contracts, and major transitions.</p>
+      <div class="acts"><a class="btn" href="/contact">Talk through a decision</a><span>30 minutes. No pitch deck.</span></div>
     </div>
   </div>
 
-  <section class="band deep what">
-    <div class="wrap what-grid">
-      <div><p class="label">What I do</p><h2>A CIO on your leadership team, for the time you actually need.</h2></div>
-      <div class="what-pts">
-        <p>A fractional CIO is a seasoned technology executive who sits on your leadership team part-time. You get the judgment and accountability of a CIO without the cost of a full-time hire.</p>
-        <ul>
-          <li><b>You set the terms.</b> Goals, hours, and duration are yours to define, and they flex as the business changes.</li>
-          <li><b>You work with me directly.</b> Not a junior team, not an account manager.</li>
-          <li><b>Vendor-independent.</b> No referral fees, resale margins, or kickbacks. Ever.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
   <section class="band">
     <div class="wrap">
-      <div class="head"><p class="label">How I help</p><h2>Three ways to work together.</h2></div>
-      <div class="grid3 offers">
-        <a class="eng lead" href="#fractional-cio"><span class="k">The leadership seat</span><h3>Fractional or Interim CIO</h3><span class="t">Set monthly fee</span><p>A seasoned CIO at your leadership table a few days a month, or full coverage after a departure while you hire your permanent leader.</p></a>
-        <a class="eng" href="#start"><span class="k">A good place to start</span><h3>Focused Engagement</h3><span class="t">Typically 2 to 6 weeks · priced up front</span><p>One decision or one area of your technology, looked at closely. You get a written recommendation and a plan your team can actually carry out.</p></a>
-        <a class="eng" href="#advisory"><span class="k">A sounding board</span><h3>Executive Advisory</h3><span class="t">Set monthly fee</span><p>A set monthly session with you or the person who leads your technology, plus a call before the big decisions. Advice and coaching; your team keeps running the work.</p></a>
+      <div class="head"><p class="label">How I help</p><h2>Four ways to work together.</h2></div>
+      <div class="grid4 offers four">
+        <a class="eng" href="/how-i-help#start"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18"/><path d="M24 6v3M24 39v3M6 24h3M39 24h3"/><path d="M24 12l3.2 8.8L36 24l-8.8 3.2L24 36l-3.2-8.8L12 24l8.8-3.2z"/><path d="M24 12l3.2 8.8L24 24z" fill="currentColor"/><circle cx="24" cy="24" r="1.6" fill="currentColor"/></g></svg></span><span class="k">Typically 2 to 6 weeks</span><h3>Go-Forward Plan</h3><p>One decision or one area of your technology, with a clear plan to act on.</p></a>
+        <a class="eng" href="/how-i-help#interim"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6l14 5.5v11c0 9.2-6 15.8-14 19.5-8-3.7-14-10.3-14-19.5v-11z"/><path d="M17 24.5l5 5 9.5-10"/></g></svg></span><span class="k">Typically 3 to 9 months</span><h3>Interim CIO</h3><p>Full executive coverage through a leadership gap or transition.</p></a>
+        <a class="eng" href="/how-i-help#fractional"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="11" width="32" height="29" rx="3"/><path d="M8 19h32M16 7v8M32 7v8"/><rect x="13" y="24" width="5" height="4" rx="1" fill="currentColor"/><rect x="21.5" y="31" width="5" height="4" rx="1" fill="currentColor"/><rect x="30" y="24" width="5" height="4" rx="1" fill="currentColor"/></g></svg></span><span class="k">A few days a month</span><h3>Fractional CIO</h3><p>Ongoing senior leadership, without the cost of a full-time hire.</p></a>
+        <a class="eng" href="/how-i-help#advisory"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="17" r="6"/><path d="M6 39c0-7 5-11.5 11-11.5S28 32 28 39"/><circle cx="32" cy="15" r="5"/><path d="M30 26.5c1-.3 1.8-.4 2.6-.4 5.2 0 9.4 4 9.4 10.4"/></g></svg></span><span class="k">A set monthly session</span><h3>Executive Advisory</h3><p>A sounding board and coaching for you or your IT leader.</p></a>
       </div>
-      <p style="margin-top:22px"><a href="#services">How each one works</a></p>
     </div>
   </section>
+  <section class="promise">
+    <ul class="wrap">
+      <li><b>You set the terms.</b> Goals, hours, and duration are yours.</li>
+      <li><b>You work with me directly.</b> No junior team.</li>
+      <li><b>Vendor-independent.</b> No referral fees. Ever.</li>
+    </ul>
+  </section>
+
+
 
   <section class="band mist topo">
     <svg class="contours" data-topo="6" aria-hidden="true"></svg>
     <div class="wrap">
       <div class="head"><p class="label">Situations I'm called in for</p><h2>Sound familiar?</h2></div>
-      <div class="grid2">
-        <article class="job"><h3>Your IT leader just left, or you've never had one.</h3><p>I step in within days, keep projects and vendors on course, and help you hire the right permanent leader.</p></article>
-        <article class="job"><h3>Everyone's asking about AI, and you need a clear answer soon.</h3><p>You get a one-page position: where AI fits your business, the guardrails to put in place first, and a sensible next step.</p></article>
-        <article class="job"><h3>A vendor wants a seven-year contract, and nobody on your team has negotiated one like it.</h3><p>You get the full-term cost, the terms worth pushing back on, and a clear recommendation: sign, renegotiate, or compete it.</p></article>
-        <article class="job"><h3>New owners, a merger, or fast growth is changing everything.</h3><p>I line up your technology plan, vendor contracts, and leadership team so the business keeps moving without disruption.</p></article>
+      <div class="grid2 fam">
+        <article class="job"><h3>Your IT leader just left, or you've never had one.</h3><p>Steady coverage within days, and help hiring the right leader.</p></article>
+        <article class="job"><h3>Everyone's asking about AI, and you need an answer.</h3><p>A one-page position: where AI fits, and the guardrails to set first.</p><a class="fam-link" href="/ai">Am I behind? Take the 2-minute check &rarr;</a></article>
+        <article class="job"><h3>A big vendor contract is up, and nobody has negotiated one like it.</h3><p>The real cost, the terms to push back on, and a clear call.</p></article>
+        <article class="job"><h3>Your technology team isn't keeping up with the business.</h3><p>The right people, structure, and programs to get ahead of it.</p></article>
       </div>
-      <p style="margin-top:26px"><a href="#situations">More situations I'm called in for</a></p>
+      <p style="margin-top:26px"><a href="/how-i-help#situations">More situations I'm called in for</a></p>
     </div>
   </section>
 
   <section class="band">
     <div class="wrap">
-      <figure class="sig"><blockquote>Experience is knowing what technology can do. Wisdom is knowing what it should do for your business.</blockquote><figcaption><cite>Jack Martin</cite>, founder. 38 years in technology, 13 as a CIO on the executive team. <a href="#about">More about me</a></figcaption></figure>
+      <figure class="sig"><blockquote>Experience is knowing what technology can do. Wisdom is knowing what it should do for your business.</blockquote><figcaption><cite>Jack Martin</cite>, founder. 38 years in technology, 13 as a CIO on the executive team. <a href="/about">More about me</a></figcaption></figure>
     </div>
   </section>
 
   <section class="band mist"><div class="wrap" data-invite></div></section>
 </section>
-
-<!-- ============ SERVICES ============ -->
-<section class="page" data-page="services">
-  <div class="phead"><div class="wrap"><div><p class="label">How I help</p><h1>Three ways to work together.</h1><p class="lede">Most clients either need a CIO in the seat, or need one critical business question answered well. Everything is priced up front and agreed with you in writing: usually a fixed fee for focused work and a set monthly fee for ongoing leadership. No surprise invoices.</p></div>
-    <svg class="ill" viewBox="0 0 240 180" aria-hidden="true"><use href="#a-compass"/></svg></div></div>
-
-  <nav class="jump wrap" aria-label="On this page"><a href="#fractional-cio">Fractional or Interim CIO</a><a href="#start">Focused Engagement</a><a href="#advisory">Executive Advisory</a><a href="#situations">Situations</a></nav>
-
-  <section class="band" id="sec-fractional-cio"><div class="wrap">
-    <div class="head"><p class="label">The leadership seat · set monthly fee</p><h2>Fractional or Interim CIO</h2>
-      <p class="lede">A fractional CIO is a seasoned technology executive who sits on your leadership team part-time. You get the judgment and accountability of a CIO without the cost of a full-time hire.</p></div>
-    <div class="fx-wrap"><table class="fx">
-      <thead><tr><th scope="col"><span class="sr">Question</span></th><th scope="col">Fractional CIO</th><th scope="col">Interim CIO</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Why companies hire it</th><td>Ongoing executive technology leadership, or leadership for a specific initiative</td><td>Executive accountability for technology during a transition: a leadership departure, a search, a merger, or new owners</td></tr>
-        <tr><th scope="row">Time commitment</th><td>Part-time, a set number of days each month</td><td>More involvement, scaled to what the transition needs</td></tr>
-        <tr><th scope="row">Accountability</th><td>Defined with you; can include owning the technology function</td><td>Clear ownership of the technology function until your permanent leader starts</td></tr>
-        <tr><th scope="row">Duration</th><td>Ongoing or project-based, often 6 to 18 months</td><td>A defined transition, often 3 to 9 months</td></tr>
-        <tr><th scope="row">Your team</th><td>I lead, advise, and develop your technology leaders, with the right people in the right seats</td><td>I work through your managers, who keep running day-to-day operations</td></tr>
-        <tr><th scope="row">End goal</th><td>Build or sustain executive technology capability</td><td>Hand off to the right permanent leader, with the organization ready</td></tr>
-        <tr><th scope="row">Best suited for</th><td>Companies that need senior technology leadership without a full-time CIO</td><td>Companies in transition, with capable managers handling daily operations</td></tr>
-      </tbody>
-      <tfoot><tr><th scope="row">Set by you</th><td colspan="2"><b>Goals, hours, and duration are yours to define.</b> We agree on them at the start, put them in writing, and adjust as the business changes: more time during a crunch, less when things are steady.</td></tr></tfoot>
-    </table></div>
-
-    <div class="head" style="margin-top:64px"><p class="label">The difference it makes</p><h2>What changes when a CIO is at your table.</h2></div>
-    <div class="grid3">
-      <article class="job"><p class="label">What gets done</p><h3>Technology decisions get made on purpose.</h3><p>A plan tied to your strategic plan. Vendors and contracts managed. A budget you can defend. A team with a leader.</p></article>
-      <article class="job"><p class="label">How it feels</p><h3>You stop carrying decisions you don't feel equipped to make.</h3><p>Someone who has sat in the seat is accountable for technology, so you can get back to running the business.</p></article>
-      <article class="job"><p class="label">How you're seen</p><h3>Your people see technology in steady hands.</h3><p>So do your owners, your board, and your examiners. You walk into the next big meeting with answers, not apologies.</p></article>
-    </div>
-    <p class="cred" style="margin-top:36px;max-width:70ch">The best fractional engagements make themselves unnecessary. Part of the job is building a team that runs without me.</p>
-  </div></section>
-
-  <section class="band svc mist" id="sec-start"><div class="wrap">
-    <div class="head"><p class="label">A good place to start · priced up front</p><h2>Focused Engagement</h2><p class="muted">One decision or one area of your technology, scoped and priced up front. Typically 2 to 6 weeks. Many fractional engagements begin here, with no obligation to continue.</p></div>
-    <div class="grid2">
-      <article class="card" id="sec-decision-sprint"><h3>Common starting points</h3><ul class="ticks">
-        <li>Choosing a major system or vendor: due diligence, or help writing or reviewing an RFP</li>
-        <li>A large contract renewal or negotiation</li>
-        <li>An independent read on a decision you've mostly made</li>
-        <li>Your technology spend: where the money goes, and where it's leaking</li>
-        <li>How your technology team, or your outside IT provider, is organized and managed</li>
-        <li>An AI plan, budget, and roadmap (<a href="#ai">details</a>)</li>
-        <li>Getting your technology ready for a sale, a merger, or new owners</li>
-      </ul></article>
-      <article class="card" id="sec-assessments"><h3>What you get</h3><p>Working sessions with your leaders, then a written recommendation in plain business language and a prioritized plan sized to what your team can actually take on.</p><p>Your people bring the facts; I structure the work, lead the sessions, and recommend what to do next. You decide.</p><div class="roi"><b>$1.2M+ a year</b><span>recovered when I renegotiated major vendor contracts as a CIO</span></div></article>
-    </div>
-  </div></section>
-
-  <section class="band svc" id="sec-advisory"><div class="wrap svc-grid">
-    <svg class="ill" viewBox="0 0 240 180" aria-hidden="true"><use href="#a-advisory"/></svg>
-    <div class="prose">
-      <p class="label">A sounding board · set monthly fee</p>
-      <h2>Executive Advisory</h2>
-      <p>For owners and leaders who want an experienced, independent voice, whether you have a technology leader, an IT manager, or an outside IT provider. We meet on a set schedule each month, and you can call me before the big decisions.</p>
-      <p>I don't run the work. I advise, and I coach the people who do: your technology leader, or the executive who oversees IT, often a CFO or COO. Your team makes better calls and grows along the way. When new owners or a merger change everything, I can advise your leadership team through it.</p>
-      <p class="payoff">Ask the hard questions in private. Show up ready in public.</p>
-    </div>
-  </div></section>
-
-  <section class="band topo mist" id="sec-cio-areas"><svg class="contours" data-topo="6" aria-hidden="true"></svg><div class="wrap">
-    <div class="head"><p class="label">What I take on as your CIO</p><h2>The areas I lead.</h2><p class="muted">I set the direction, make the executive calls, and build the team to carry them out.</p></div>
-    <div class="grid4">
-      <div class="area ill"><svg viewBox="0 0 240 180" aria-hidden="true"><use href="#a-compass"/></svg><p class="q">"Technology isn't moving the business forward."</p><p>Technology strategy, digital initiatives, AI, and business intelligence, with a roadmap tied to your business goals.</p></div>
-      <div class="area ill"><svg viewBox="0 0 240 180" aria-hidden="true"><use href="#a-crossing"/></svg><p class="q">"We're about to bet the company on a big transition."</p><p>New owners, integrations, major system conversions, and high-stakes vendor selection and contracts.</p></div>
-      <div class="area ill"><svg viewBox="0 0 240 180" aria-hidden="true"><use href="#a-crew"/></svg><p class="q">"We don't have the right team or structure."</p><p>Organization design, clear leadership roles, the right people in the right seats, and recruiting your permanent technology leader.</p></div>
-      <div class="area ill"><svg viewBox="0 0 240 180" aria-hidden="true"><use href="#a-sonar"/></svg><p class="q">"I can't tell if IT is running well, or if we're exposed."</p><p>Project delivery discipline, core IT processes, budget accountability, reporting your leaders can actually read, cybersecurity, and risk.</p></div>
-    </div>
-  </div></section>
-
-  <section class="band" id="sec-situations"><div class="wrap">
-    <div class="head"><p class="label">Situations I'm called in for</p><h2>It usually starts with a question you can't answer yet.</h2><p class="muted">Open any of these to see how I'd start. Once we agree to work together and your key people can make time, here's what you'd have after the first 48 hours. I advise and lead; your team and outside partners do the hands-on work.</p></div>
-    <div class="moments" id="moments"></div>
-  </div></section>
-
-  <section class="band mist"><div class="wrap grid2">
-    <div><h3 style="margin-bottom:12px">Who I'm not the right fit for</h3><ul class="ticks"><li>Help-desk support or managed IT services</li><li>Staff augmentation or open-ended project work</li><li>Hands-on coding, system administration, or other individual-contributor work</li><li>Performing audits or security testing myself; I'll share what good practice looks like and help you hire the right firm</li></ul></div>
-    <div><h3 style="margin-bottom:12px">Continuity</h3><p>Every engagement is documented as it goes, so your team owns the work. When you need specialists, I help you choose the right firm and keep them accountable, with no referral fees.</p></div>
-  </div></section>
-  <section class="band"><div class="wrap" data-invite></div></section>
-</section>
-
-<!-- ============ AI ============ -->
-<section class="page" data-page="ai">
-  <div class="phead"><div class="wrap"><div><p class="label">AI strategy</p><h1>AI with a business case, not a press release.</h1><p class="lede">Your owners, your staff, and every vendor are pushing you to do something with AI. The real questions are executive ones: Which use cases fit the business? What will they cost to run, not just to pilot? What data, security, and risk controls do we need? Who owns the outcome?</p></div>
-    <svg class="ill" viewBox="0 0 240 180" aria-hidden="true"><use href="#a-ai"/></svg></div></div>
-  <section class="band"><div class="wrap">
-    <div class="head"><p class="label">AI Plan and Budget · a Focused Engagement · 4 to 6 weeks · priced up front</p><h2>Four steps from pressure to a funded plan.</h2></div>
-    <div class="grid4">
-      <div class="job"><h3>Where you stand</h3><p>What AI is already in use, officially or not, and what your data, people, and practices can support today.</p></div>
-      <div class="job"><h3>Use cases that fit</h3><p>Working sessions with your leaders to choose the few uses that fit your goals, your culture, and your appetite for change.</p></div>
-      <div class="job"><h3>Real cost and budget</h3><p>Licensing, usage fees, integration, data readiness, process change, and ongoing support. Most AI budgets miss the run costs.</p></div>
-      <div class="job"><h3>Roadmap and guardrails</h3><p>A sequenced plan with owners and measures, plus the simple policies and review points that fit your industry.</p></div>
-    </div>
-  </div></section>
-  <section class="band mist"><div class="wrap grid2">
-    <div class="card"><p class="label">Proof</p><div class="roi"><b>60%</b><span>less live-agent demand after deploying an AI assistant in our contact center</span></div><p>As a technology executive I worked with leadership to choose and prioritize AI uses, launched enterprise AI tools, and built AI into our applications. That work also sped up loan approvals. I've since built AI budgets and roadmaps with other leadership teams.</p></div>
-    <div class="card"><p class="label">Sized to your business</p><p>Most companies don't need a big leap in AI maturity. They need a few practical steps their team can actually take. The plan fits your culture, your budget, and your regulatory requirements.</p><p>Afterward, I can stay on as your fractional CIO to help your team put it in place and build the habits that make it stick.</p></div></div>
-  </div></section>
-  <section class="band"><div class="wrap" data-invite data-q="Facing an AI decision you can't afford to get wrong?"></div></section>
-</section>
-
-<!-- ============ ABOUT ============ -->
-<section class="page" data-page="about">
-  <section class="band"><div class="wrap meet about-hero">
-    <div class="photo-frame" style="max-width:360px"><img class="photo" src="images/about-portrait.jpg" alt="Jack Martin, founder of Platte Point Advisors"></div>
-    <div class="prose">
-      <p class="label">Who you'd be working with</p>
-      <h1>I started by writing code. I spent the last 13 years on the executive team, deciding what it should do.</h1>
-      <p>Thirty-eight years in technology have taught me that every major shift forces you to relearn the playbook—and reinventing myself through each one has been the best part of the job. I built software before office PCs were networked, watched Mosaic (the first web browser) and the internet rewrite how businesses reach customers, kept a bank steady through the 2008 financial crisis, moved core systems to the cloud and onto mobile, and shifted an entire workforce remote overnight in 2020 with zero downtime. Along the way, I've been through six mergers and acquisitions from both sides of the table—as the buyer and as the company being bought—and led the technology side as an executive. Now I'm helping leadership teams navigate the biggest shift yet: AI.</p>
-      <p>Every one of those waves raised the same questions your team is asking today: What should we do? What will it really cost? Who will make it work?</p>
-    </div>
-  </div></section>
-
-  <section class="band mist"><div class="wrap grid2 lead-grid">
-    <div><p class="label">How I lead</p><h2>Clarity, trust, and room to run.</h2></div>
-    <div class="prose">
-      <p>Great teams don't need micromanagement. I believe in treating people with genuine respect, giving them straight answers, and making sure everyone understands the why behind what we're building. From there, I empower people to take real ownership and calculated risks, keeping smart guardrails in place so they can stretch, learn fast, and recover quickly when things don't go as planned.</p>
-      <p>I also coach. I share my reasoning, let my leaders make the call, and talk it through with them afterward. In a fractional role, that matters most: when I step away, the judgment stays with your team.</p>
-    </div>
-  </div></section>
-
-  <section class="band deep">
-    <div class="wrap">
-      <p class="label">Results from my CIO and technology leadership roles</p>
-      <h2 style="margin-top:14px;font-size:clamp(1.7rem,3.3vw,2.5rem);max-width:26ch">The impact, in numbers.</h2>
-      <div class="stats">
-        <div class="stat"><b>13 years</b><span>Partnering with the CEO and board to shape company strategy and tie technology to business goals</span></div>
-        <div class="stat"><b>6</b><span>Mergers and acquisitions from both sides of the table, including leading the technology integration</span></div>
-        <div class="stat"><b>$1.2M+ a year</b><span>In recurring savings from renegotiating major vendor contracts</span></div>
-        <div class="stat"><b>25 → 45</b><span>Scaled the technology team, built its leadership bench, and created an in-house software engineering group</span></div>
-        <div class="stat"><b>60%</b><span>Reduction in live-agent call volume after launching an AI assistant in our contact center</span></div>
-        <div class="stat"><b>35%</b><span>Improvement in on-time project delivery after building a project management office from scratch</span></div>
-      </div>
-      <p style="margin-top:32px;font-size:.84rem;color:var(--bay-muted)">Results from prior leadership roles. Client engagements are confidential.</p>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="wrap">
-      <div class="head"><p class="label">Where I've done this work</p><h2>The industries where the stakes run highest.</h2></div>
-      <div class="grid2">
-        <article class="card"><h3>Credit unions and regulated financial institutions</h3><p>Core platform decisions, digital banking roadmaps, getting ready for examiner and audit questions, and independent vendor selection.</p><p class="cred">13 years as CIO of $1B+ financial institutions.</p></article>
-        <article class="card"><h3>Growing, owner-led, and private equity-backed companies</h3><p>Getting the technology basics right, choosing and negotiating with vendors, building a small team that fits, and getting ready for growth, a sale, or new owners.</p><p class="cred">Earlier career in pharmaceutical research, automotive data, and commercial banking.</p></article>
-      </div>
-      <p class="muted" style="font-size:.92rem;margin-top:20px">Full career history on <a href="https://www.linkedin.com/in/jack-martin-43013318/" target="_blank" rel="noopener">LinkedIn</a>.</p>
-    </div>
-  </section>
-
-  <section class="band mist"><div class="wrap grid2 lead-grid">
-    <div><p class="label">How I use AI</p><h2>I use it every day, not just advise on it.</h2></div>
-    <div class="prose"><p>It's my research analyst, my first-draft writer, and my sparring partner. I've gone from asking it questions to having it build working software while I play product owner. In fact, I planned and built this website with AI tools. That practical experience shapes the AI plans I build with clients.</p></div>
-  </div></section>
-
-  <section class="band"><div class="wrap grid2 lead-grid">
-    <div><p class="label">Outside of work</p><h2>How I recharge</h2></div>
-    <div class="prose">
-      <p>Nothing matters more to me than the people in my life—my wife, our two grown kids, and the close friends who make every adventure better. Whether we're out on the boat on our lake, catching a live game together, or pushing our limits on bikes, trails, and golf courses, that's where life actually happens.</p>
-      <p>When I need to clear my head on my own, you'll find me chasing cold-water steelhead when the wind kicks up or sitting in the quiet of the fall woods. Protecting time outside of work—and keeping exercise front and center—isn't a luxury for me; it's non-negotiable, and it's why I show up sharp when it's time to execute.</p>
-    </div>
-  </div></section>
-
-  <section class="band topo mist"><svg class="contours" data-topo="6" aria-hidden="true"></svg><div class="wrap grid2 lead-grid">
-    <div><p class="label">The name</p><h2>Why Platte Point</h2>
-    <figure class="pp-map ill" aria-label="Sketch map of Platte Bay on Lake Michigan, with Platte Point marked where the Platte River meets the bay">
-      <svg viewBox="0 0 400 300" aria-hidden="true"><g fill="none"  stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--draw-soft)"><path d="M14 50c43-6 87 7 132-1M13 91c55-7 111 10 172 0M13 136c62-8 126 10 195 1M14 184c49-6 99 7 149 1M15 232c70-8 139 10 212 0M76 270c67-6 134 7 201 0"/><path d="M248 41q13-12 26 0 13-12 26 0M305 123q12-11 24 0M327 223q13-12 26 0 13-12 26 0"/><circle cx="221" cy="181" r="13"/></g><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M151 9c44 31 94 52 108 94 13 40-6 70-38 78 34 24 75 66 169 102"/><path d="M221 181c25-6 38-19 59-22 26-4 35-25 57-31 25-7 33-26 53-35"/></g><circle cx="221" cy="181" r="7" style="fill:var(--red)"/><g fill="currentColor" font-family="Newsreader, Georgia, serif" font-style="italic"><text x="23" y="284" font-size="15">Lake Michigan</text><text x="166" y="112" font-size="14">Platte Bay</text><text x="293" y="181" font-size="13">Platte River</text><text x="198" y="208" text-anchor="end" font-size="12">Platte Point</text></g></svg>
-    </figure></div>
-    <div class="prose">
-      <p>Platte Point sits on Lake Michigan where the Platte River meets the bay, tucked into the Sleeping Bear Dunes in Northern Michigan. It's a remarkably unspoiled stretch of shoreline—a place I return to often to fish, defined by clear water, quiet focus, and abundant wildlife from bald eagles and otters to deer along the banks. The logo is the sunrise over that bay, the same view that opens this site.</p>
-      <p>Those same qualities—clarity, direction, and calm—are what I aim to bring to every engagement. Good technology leadership isn't about adding noise; it's about cutting through complexity, seeing the horizon clearly, and staying oriented to true north when conditions shift.</p>
-    </div>
-  </div></section>
-  <section class="band"><div class="wrap" data-invite></div></section>
-</section>
-
-<!-- ============ CONTACT ============ -->
-<section class="page" data-page="contact">
-  <section class="band"><div class="wrap contact-grid">
-    <div>
-      <p class="label">Talk through a decision</p>
-      <h1>Bring me the decision. I'll handle the scheduling.</h1>
-      <p class="lede" style="margin-top:16px">Share a quick note on what's on your plate and who I should coordinate with. I read every message personally and will take care of setting up a time.</p>
-      <form class="cform" id="cform" novalidate>
-        <div class="f"><label for="f-name">Name <span class="req">(required)</span></label><input id="f-name" name="name" autocomplete="name" required></div>
-        <div class="f2">
-          <div class="f"><label for="f-email">Work email <span class="req">(required)</span></label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-          <div class="f"><label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization"></div>
-        </div>
-        <fieldset class="f">
-          <legend>Who should I coordinate with to set up a time? <span class="req">(required)</span></legend>
-          <label class="opt"><input type="radio" name="coord" value="me" checked> Reach out to me directly</label>
-          <label class="opt"><input type="radio" name="coord" value="assistant"> Coordinate with my assistant</label>
-          <div class="f2 asst" id="asst" hidden>
-            <div class="f"><label for="f-aname">Assistant's name</label><input id="f-aname" name="assistant_name"></div>
-            <div class="f"><label for="f-acontact">Assistant's email or phone</label><input id="f-acontact" name="assistant_contact"></div>
-          </div>
-          <div class="f" id="mephone"><label for="f-phone">Phone, if you'd rather I call</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
-        </fieldset>
-        <div class="f"><label for="f-when">Ideal timeframe or target date</label><input id="f-when" name="timeframe" placeholder="e.g., next week, mornings ET, or before our March planning meeting"></div>
-        <div class="f"><label for="f-what">What decision or challenge are you working through?</label><textarea id="f-what" name="decision" rows="4" placeholder="A sentence or two is plenty."></textarea></div>
-        <div class="hp" aria-hidden="true"><label>Leave this empty<input type="checkbox" name="botcheck" tabindex="-1"></label></div>
-        <p class="err" id="ferr" role="alert" hidden>Please add your name and a valid work email.</p>
-        <p class="err" data-fail role="alert" hidden>Something went wrong sending your note. Please email me directly at jack.martin@plattepointadvisors.com.</p>
-        <button class="btn" type="submit">Send note</button>
-        <p class="muted fine">Your note comes straight to me and is used only to reply.</p>
-      </form>
-      <div class="sent" id="sent" hidden tabindex="-1">
-        <h2>Note received. Thank you.</h2>
-        <p>I read every message personally and will reach out within two business days to coordinate a time for us to talk.</p>
-        <p>If you need me sooner, email <a href="mailto:jack.martin@plattepointadvisors.com">jack.martin@plattepointadvisors.com</a> or call (810) 252-8848.</p>
-      </div>
-    </div>
-    <aside class="next">
-      <h2>What happens next</h2>
-      <ol>
-        <li><b>I read your note myself.</b></li>
-        <li><b>Within two business days,</b> I reach out to you or your assistant with a few times that fit your timeframe.</li>
-        <li><b>We talk for 30 minutes.</b> No pitch deck. If I'm not the right fit, I'll tell you and point you to someone who is.</li>
-      </ol>
-      <div class="cc" style="margin-top:28px">
-        <p style="font-weight:600">Prefer to email or call?</p>
-        <div class="row"><b>E</b><span><span class="sel">jack.martin@plattepointadvisors.com</span><button class="copy" type="button">Copy</button></span></div>
-        <div class="row"><b>P</b><span class="sel">(810) 252-8848</span></div>
-      </div>
-    </aside>
-  </div></section>
-  <section class="band mist"><div class="wrap grid2">
-    <div class="prose"><h2>Know someone facing a big technology decision?</h2><p>Most of my work comes through introductions from people I've worked with. If a colleague is between CIOs, wrestling with AI, or about to sign a major contract, I'd be grateful for an introduction.</p><p><a class="btn ghost" href="#introduce">Make an introduction</a></p></div>
-    <div class="prose"><h2>Where I work</h2><p>Based in Traverse City, Michigan. Working with clients nationally, on site when it matters.</p></div>
-  </div></section>
-</section>
-
-<!-- ============ INTRODUCE ============ -->
-<section class="page" data-page="introduce">
-  <section class="band"><div class="wrap contact-grid">
-    <div>
-      <p class="label">Make an introduction</p>
-      <h1>Know someone facing a big technology decision?</h1>
-      <p class="lede" style="margin-top:16px">Most of my work comes through introductions from people I've worked with. Tell me a little about who you have in mind, and I'll take it from there with care.</p>
-      <form class="cform" id="iform" novalidate>
-        <h2 class="fh">About you</h2>
-        <div class="f2">
-          <div class="f"><label for="i-name">Your name <span class="req">(required)</span></label><input id="i-name" name="name" autocomplete="name" data-req></div>
-          <div class="f"><label for="i-email">Your email <span class="req">(required)</span></label><input id="i-email" name="email" type="email" autocomplete="email" data-req data-email></div>
-        </div>
-        <h2 class="fh">Who you're introducing</h2>
-        <div class="f2">
-          <div class="f"><label for="i-pname">Their name <span class="req">(required)</span></label><input id="i-pname" name="contact_name" data-req></div>
-          <div class="f"><label for="i-pco">Company and role</label><input id="i-pco" name="contact_company" placeholder="e.g., CFO, Acme Manufacturing"></div>
-        </div>
-        <div class="f"><label for="i-pcontact">Their email or phone</label><input id="i-pcontact" name="contact_reach" placeholder="Optional if you'd rather introduce us yourself"></div>
-        <div class="f"><label for="i-what">What's going on?</label><textarea id="i-what" name="situation" rows="3" placeholder="e.g., their IT director just left, or the board is pushing on AI"></textarea></div>
-        <fieldset class="f">
-          <legend>How would you like to handle the introduction? <span class="req">(required)</span></legend>
-          <label class="opt"><input type="radio" name="how" value="cc" checked> I'll send an email introducing us and copy you</label>
-          <label class="opt"><input type="radio" name="how" value="mention"> Please reach out to them and mention my name</label>
-          <label class="opt"><input type="radio" name="how" value="fyi"> Just a heads-up for now; don't contact them yet</label>
-        </fieldset>
-        <div class="hp" aria-hidden="true"><label>Leave this empty<input type="checkbox" name="botcheck" tabindex="-1"></label></div>
-        <p class="err" role="alert" hidden>Please add your name, a valid email, and the name of the person you're introducing.</p>
-        <p class="err" data-fail role="alert" hidden>Something went wrong sending this. Please email me directly at jack.martin@plattepointadvisors.com.</p>
-        <button class="btn" type="submit">Send introduction</button>
-        <p class="muted fine">This comes straight to me. I'll never share it, and I won't contact anyone you've asked me not to.</p>
-      </form>
-      <div class="sent" hidden tabindex="-1">
-        <h2>Thank you. That means a lot.</h2>
-        <p>I'll treat this introduction with care and let you know how it goes.</p>
-        <p>If it's easier, you can always copy me on an email directly: <a href="mailto:jack.martin@plattepointadvisors.com">jack.martin@plattepointadvisors.com</a>.</p>
-      </div>
-    </div>
-    <aside class="next">
-      <h2>What happens next</h2>
-      <ol>
-        <li><b>I read it myself</b> and send you a quick thank-you.</li>
-        <li><b>I follow your lead.</b> If you're making the introduction, I'll watch for your email. If you've asked me to reach out, I'll mention you by name.</li>
-        <li><b>I keep you posted.</b> Without sharing anything confidential, I'll let you know how it goes.</li>
-      </ol>
-      <div class="cc" style="margin-top:28px">
-        <p style="font-weight:600">The simplest way</p>
-        <p class="muted" style="font-size:.95rem">Send an email introducing us, with me copied:</p>
-        <div class="row"><b>E</b><span><span class="sel">jack.martin@plattepointadvisors.com</span><button class="copy" type="button">Copy</button></span></div>
-      </div>
-    </aside>
-  </div></section>
-</section>
-
-<!-- ============ PRIVACY ============ -->
-<section class="page" data-page="privacy">
-  <section class="band"><div class="wrap"><div class="prose privacy">
-    <p class="label">Effective November 24, 2026</p>
-    <h1 style="font-size:2rem">Privacy</h1>
-    <p>Platte Point Advisors is an assumed name of Seas The Day Fishing Co., LLC, based in Traverse City, Michigan. This statement explains what information this website collects and how I use it. In short: I collect only what you choose to send me, I use it only to respond, and I never sell it.</p>
-    <h2>What I collect</h2>
-    <ul class="ticks">
-      <li><b>What you send me.</b> When you use the "Talk through a decision" or "Make an introduction" forms, I receive the details you enter: your name, email address, phone number, company, role, and message. If you introduce someone, I receive the contact details you share about them.</li>
-      <li><b>Basic, anonymous site statistics.</b> The site uses privacy-friendly analytics that count visits and pages viewed without advertising cookies and without identifying you personally.</li>
-    </ul>
-    <h2>How I use it</h2>
-    <ul class="ticks">
-      <li>To reply to you and schedule a conversation.</li>
-      <li>For an introduction, to follow up according to the preference you selected on the form.</li>
-      <li>To understand, in aggregate, which pages on the site are useful.</li>
-    </ul>
-    <p>I never sell, rent, or trade your information, and I won't add you to a marketing mailing list.</p>
-    <h2>Who else handles it</h2>
-    <p>A small number of service providers help run this site: website hosting, privacy-friendly analytics, and delivering form messages to my email. They handle your information only to provide those services to me. I may also disclose information if the law requires it.</p>
-    <h2>How long I keep it</h2>
-    <p>Messages are stored in my business email, protected by encryption and access controls, for as long as needed to respond and keep a record of our conversation. You can ask me to delete your information at any time.</p>
-    <h2>Your choices</h2>
-    <p>To see, correct, or delete what you've sent me, email <a href="mailto:jack.martin@plattepointadvisors.com">jack.martin@plattepointadvisors.com</a>. I'll respond promptly.</p>
-    <h2>Confidential information</h2>
-    <p>Please don't send confidential, proprietary, or sensitive business details through the website forms. A brief overview is plenty to get started; we'll cover specifics in conversation and, when appropriate, under a mutual non-disclosure agreement.</p>
-    <h2>Changes to this statement</h2>
-    <p>If I update this statement, I'll post the revised version here with a new effective date.</p>
-  </div></div></section>
-</section>
 </main>
 
-<footer><div class="wrap foot">
-  <div><p class="t">Clear direction. Sound advice.</p><p style="margin-top:6px">Based in Traverse City, Michigan. Serving clients nationally.</p><p style="margin-top:6px">Named for a point on Platte Bay, Lake Michigan. The logo is sunrise over the bay.</p></div>
-  <div><p><a href="#introduce">Make an introduction</a> · <a href="https://www.linkedin.com/in/jack-martin-43013318/" target="_blank" rel="noopener">LinkedIn</a> · <a href="#privacy">Privacy</a></p><p style="margin-top:6px">© 2026 Platte Point Advisors</p></div>
-</div></footer>
+<footer class="site-foot">
+  <div class="wrap fline">
+    <span>© 2026 Platte Point Advisors</span>
+    <nav aria-label="Footer"><a href="/introduce">Make an introduction</a><a href="/why-platte-point">Why Platte Point</a><a href="/privacy">Privacy</a></nav>
+    <a class="li" href="https://www.linkedin.com/in/jack-martin-43013318/" target="_blank" rel="noopener" aria-label="Jack Martin on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4v11H3zm7 0h3.8v1.6h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.78 2.65 4.78 6.1v5.36h-4v-4.75c0-1.13-.02-2.59-1.58-2.59-1.58 0-1.82 1.23-1.82 2.5v4.84h-4z"/></svg></a>
+  </div>
+</footer>
 
 <script>
 {
 const moments=[
- ["i-table","Big technology decisions keep landing on your desk, and nobody on your leadership team speaks technology.","I meet with you and your leadership team to list the technology decisions in motion and what each one commits you to.","A short written read on which decisions need an executive call now, and a recommended engagement to build a technology plan tied to your strategic plan."],
- ["i-seat","Your IT leader just left, or you're creating the role for the first time, and the work can't wait for the search.","I meet your technology team and key vendors to understand what's in flight and what can't slip.","A 90-day continuity plan, a recommendation on interim coverage, and a clear picture of the role you should hire for."],
- ["i-ai","Your owners or board ask, “What's our AI plan?” and you need an answer in the next few weeks.","I sit with you and two or three leaders to learn where AI is already in use, officially or not, and what the business needs.","The outline of a one-page position: where AI fits your business, the guardrails to put in place first, and a sensible next step. The finished page is ready for the meeting."],
- ["i-contract","Your main software vendor wants a seven-year renewal, and nobody on your team has negotiated one like it.","I review the proposal and the key terms with your team.","The full-term cost, the questions to put to the vendor, the terms worth pushing back on, and a recommended approach: sign, renegotiate, or compete it."],
- ["i-spend","Your technology bills keep climbing, and nobody can tell you what you're getting for them.","I walk through last year's technology spend and the largest contracts with your finance and technology leads.","The first places worth a closer look, and a scoped review to get you the full answer."],
- ["i-shield","Your owners, auditors, or examiners are asking hard questions about cybersecurity, and they'll be back.","I review the questions on the table, your current policies, and your most recent audit or test results with your team.","An independent read on what to address first and how to present it. For the audit or testing itself, I share what good practice looks like and help you hire the right firm."],
- ["i-merge","A merger is signed, new owners arrive, or growth is outrunning your systems, and the change has to happen without customers noticing.","I meet the leaders involved to understand the systems that touch customers, money, and regulators.","The decisions your leaders need to make before day one, and a recommended approach and team structure for the months of integration work that follow."]
+ ["i-table","Big technology decisions keep landing on your desk, and nobody on your team speaks technology.","I meet with your leadership team to list the decisions in motion and what each one commits you to.","A short written read on which decisions need a call now, and a recommended next step."],
+ ["i-seat","Your IT leader just left, or you've never had one, and the work can't wait.","I meet your technology team and key vendors to see what's in flight and what can't slip.","A 90-day continuity plan, a recommendation on interim coverage, and a clear picture of the role to hire."],
+ ["i-ai","Your owners or board want an AI plan, and you need an answer soon.","I sit with you and two or three leaders to learn where AI is already in use and what the business needs.","The outline of a one-page position: where AI fits, the guardrails to set first, and a sensible next step."],
+ ["i-contract","Vendor contracts and technology costs keep growing, and nobody can tell you what's worth it.","I review your largest contracts, upcoming renewals, and last year's spend with your finance and technology leads.","The terms worth pushing back on, the first places to save, and a scoped next step for each."],
+ ["i-shield","Owners, auditors, or examiners are asking hard questions about cybersecurity.","I review the questions on the table, your policies, and your latest audit or test results with your team.","An independent read on what to address first and how to present it, plus the right firm for any testing."],
+ ["i-merge","Your technology team or outside provider isn't keeping up with where the business is going.","I meet your technology leaders and key providers to see how work gets planned, delivered, and supported.","A clear read on the gaps in structure, skills, and delivery, and a recommended plan to build what's missing."]
 ];
 const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
 const ico=id=>`<svg class="ill" viewBox="0 0 48 48" aria-hidden="true"><use href="#${id}"/></svg>`;
-document.getElementById("moments").innerHTML=moments.map(m=>`<details><summary>${ico(m[0])}<span>${esc(m[1])}</span><span class="tog">First 48 hours</span></summary><div class="ans"><p><b>How I'd start:</b> ${esc(m[2])}</p><p><b>After the first 48 hours:</b> ${esc(m[3])}</p></div></details>`).join("");
-const invite=(h1,q)=>`<div class="invite"><div><p class="tag">Your next step</p><${h1?"h1":"h2"} style="margin-top:10px;font-size:clamp(1.8rem,3.4vw,2.6rem)">${h1?"Bring me the decision.":(q||"Facing a technology decision you can't afford to get wrong?")}</${h1?"h1":"h2"}><p style="margin-top:14px;max-width:52ch">The first conversation is 30 minutes, directly with me. No pitch deck. Send a short note and I'll take care of setting up the time, with you or your assistant. It helps to think about three things before we talk:</p><ol><li>What decision is on the table?</li><li>When does it have to be made?</li><li>What's the downside of getting it wrong?</li></ol></div><div class="cc"><a class="btn" href="#contact" style="justify-self:start">Talk through your decision</a><div class="row"><b>E</b><span><span class="sel">jack.martin@plattepointadvisors.com</span><button class="copy" type="button">Copy</button></span></div><div class="row"><b>P</b><span class="sel">(810) 252-8848</span></div><p class="muted" style="font-size:.86rem">I take on a small number of clients at a time so each gets senior attention. If I'm not the right fit, I'll tell you and point you to someone who is.</p></div></div>`;
+{const mo=document.getElementById("moments");if(mo)mo.innerHTML=moments.map(m=>`<details><summary>${ico(m[0])}<span>${esc(m[1])}</span><span class="tog">First 48 hours</span></summary><div class="ans"><p><b>How I'd start:</b> ${esc(m[2])}</p><p><b>After the first 48 hours:</b> ${esc(m[3])}</p></div></details>`).join("");}
+const invite=(h1,q)=>`<div class="invite short"><div><p class="tag">Your next step</p><h2 style="margin-top:10px;">${q||"Facing a technology decision you can't afford to get wrong?"}</h2><p style="margin-top:12px">30 minutes, directly with me. No pitch deck.</p></div><div><a class="btn" href="/contact">Talk through a decision</a></div></div>`;
 document.querySelectorAll("[data-invite]").forEach(el=>el.innerHTML=invite(el.hasAttribute("data-h1"),el.getAttribute("data-q")));
 document.addEventListener("click",e=>{
   const b=e.target.closest(".copy"); if(!b) return;
@@ -818,9 +833,9 @@ const sendForm=async(form,subject)=>{
   if(W3F_KEY==="W3F_KEY_HERE"){form.hidden=true;const s=form.nextElementSibling;s.hidden=false;s.focus();return;}
   const raw=Object.fromEntries(new FormData(form).entries());
   if(raw.botcheck)return;
-  const LABELS={company:"Company",coord:"Coordinate with",assistant_name:"Assistant's name",assistant_contact:"Assistant's email or phone",phone:"Phone",timeframe:"Timeframe",decision:"Decision or challenge",contact_name:"Introducing",contact_company:"Their company and role",contact_reach:"Their email or phone",situation:"What's going on",how:"How to handle it"};
+  const LABELS={message:"Message",company:"Company",coord:"Coordinate with",assistant_name:"Assistant's name",assistant_contact:"Assistant's email or phone",phone:"Phone",timeframe:"Timeframe",decision:"Decision or challenge",contact_name:"Introducing",contact_company:"Their company and role",contact_reach:"Their email or phone",situation:"What's going on",how:"How to handle it"};
   const VALUES={coord:{me:"Reach out to me directly",assistant:"Coordinate with my assistant"},how:{cc:"They'll send an email introducing us, with you copied",mention:"Reach out and mention their name",fyi:"Just a heads-up for now; don't contact them yet"}};
-  const data={name:raw.name,email:raw.email};
+  const data={email:raw.email}; if(raw.name)data.name=raw.name;
   for(const k of Object.keys(LABELS)){const v=(raw[k]||"").trim(); if(!v)continue; data[LABELS[k]]=(VALUES[k]&&VALUES[k][v])||v;}
   data.access_key=W3F_KEY; data.subject=subject; data.from_name="Platte Point Advisors website";
   btn.disabled=true; const t=btn.textContent; btn.textContent="Sending…";
@@ -833,34 +848,93 @@ const sendForm=async(form,subject)=>{
 };
 const cf=document.getElementById("cform");
 if(cf){
-  const asst=document.getElementById("asst"),mep=document.getElementById("mephone");
-  cf.addEventListener("change",e=>{if(e.target.name==="coord"){const a=e.target.value==="assistant";asst.hidden=!a;mep.hidden=a}});
   cf.addEventListener("submit",e=>{e.preventDefault();
-    const n=cf.elements.name.value.trim(),em=cf.elements.email.value.trim(),ok=n&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em);
+    const em=cf.elements.email.value.trim(),ok=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em);
     document.getElementById("ferr").hidden=!!ok; if(!ok)return;
-    sendForm(cf,"Talk through a decision: "+n+(cf.elements.company.value.trim()?" ("+cf.elements.company.value.trim()+")":""));});
+    const subj=(cf.elements.subject_line.value.trim()||"Let's talk it through");
+    sendForm(cf,subj+" ("+em+")");});
 }
 const fi=document.getElementById("iform");
 if(fi){fi.addEventListener("submit",e=>{e.preventDefault();
   const bad=[...fi.querySelectorAll("[data-req]")].some(i=>!i.value.trim()||(i.hasAttribute("data-email")&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(i.value.trim())));
   fi.querySelector(".err").hidden=!bad; if(bad)return;
   sendForm(fi,"Introduction from "+fi.elements.name.value.trim()+": "+fi.elements.contact_name.value.trim());});}
-const pages=[...document.querySelectorAll(".page")].map(p=>p.dataset.page);
-const navLinks=[...document.querySelectorAll("nav.main a")];
-const svcPages=["services"];
-const aliases=["fractional-cio","start","decision-sprint","assessments","advisory","cio-areas","situations"];
-const show=()=>{
-  const h=location.hash.slice(1); const alias=aliases.includes(h); const id=alias?"services":(pages.includes(h)?h:"home");
-  document.querySelectorAll(".page").forEach(p=>p.classList.toggle("on",p.dataset.page===id));
-  navLinks.forEach(a=>{const t=a.getAttribute("href").slice(1);const on=t===id||(t==="services"&&svcPages.includes(id));on?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current")});
-  document.title=id==="home"?"Platte Point Advisors | Fractional and Interim CIO":"Platte Point Advisors · "+(document.querySelector(`.page[data-page="${id}"] h1`)?.textContent.slice(0,40)||id);
-  if(alias){requestAnimationFrame(()=>document.getElementById("sec-"+h)?.scrollIntoView())}else{window.scrollTo(0,0)}
-  document.querySelectorAll(`.page[data-page="${id}"] svg.contours`).forEach(topoDraw);
-};
-addEventListener("hashchange",show); show();
+document.querySelectorAll(".em").forEach(e=>{e.textContent=e.dataset.u+"\u0040"+e.dataset.d});
+document.querySelectorAll(".em-link").forEach(a=>{a.href="mailto:"+a.dataset.u+"\u0040"+a.dataset.d});
+const ac=document.getElementById("aicheck");
+if(ac){
+const AR=[{k:"strat",n:"Strategy and ownership",q:["q1","q2"]},{k:"data",n:"Data and systems",q:["q3","q4"]},{k:"gov",n:"Governance and risk",q:["q5","q6"]},{k:"people",n:"People and process",q:["q7","q8"]}];
+const ST=["Exploring","Experimenting","Operating","Scaling"];
+const STX=["AI is arriving whether you plan for it or not. Your people are likely using it already. Start with an owner, guardrails, and a clear picture of what's in use.","There's activity, but it's scattered. Pilots will stall on manual hand-offs and missing rules until the foundation is in place.","Your foundation is solid. You're ready for targeted automation and formal governance, with results you can show.","You're ahead of most companies your size. Focus on the uses that create an edge, and keep governance in step."];
+const ACT={strat:["","Name one executive to own technology and AI direction.","Pick three uses tied to business bottlenecks, each with a measure.","Fund them, and review the roadmap with the board."],
+data:["","Map where core data lives and where it's re-keyed by hand.","Clean the data your first uses depend on, and give it owners.","Connect core systems around one source of truth."],
+gov:["","Publish a one-page AI policy and an approved-tool list.","Add a standard review for new tools and vendors.","Monitor use, and report AI risk to the board."],
+people:["","Document the workflows you most want to improve.","Train the leaders and teams closest to your first uses.","Build AI skills into every role, with time and budget to learn."]};
+const P90={strat:{why:"Without an owner and a short list, AI money goes to whoever asks loudest.",b:["Name one executive owner for technology and AI direction.","Pick three uses tied to real business bottlenecks, and drop the rest.","Set the measure for each before any money is spent."]},
+data:{why:"AI is only as good as the data under it. Buying tools now will make the mess bigger, faster.",b:["Map where core data lives and where it's re-keyed by hand.","Choose the one data set your first AI use depends on, and give it an owner.","Fix the biggest manual hand-off between systems before adding AI on top."]},
+gov:{why:"Your people are already using AI. Without rules, company data is leaving the building.",b:["Publish a one-page AI use policy and an approved-tool list.","Find out which AI tools are in use today, officially or not.","Add data and AI terms to vendor reviews and contract renewals."]},
+people:{why:"Automating a process nobody has written down only makes the mess faster.",b:["Document the two or three workflows you most want to improve.","Name a champion in the first team to go, and let them show what works.","Set aside training time and budget, not just licenses."]}};
+const COL=["","#E8553F","#EF7A35","#F4A41F","#8CC8EC"];
+let A=null,SI=0,TOT=0,TOUCHED=false;
+const out=document.getElementById("airesult"); out.classList.add("v2");
+const low=()=>AR.reduce((m,a)=>A[a.k]<A[m.k]?a:m,AR[0]);
+const render=sel=>{const bn=low(); const tg=sel!=null?sel:(SI<3?SI+1:null); const tl=tg==null?null:tg+1;
+  const track=ST.map((n,i)=>`<button type="button" data-st="${i}" class="${i===SI?"on":""}${i===tg&&i!==SI?" tg":""}${!TOUCHED&&i===Math.min(SI+1,3)&&i!==SI?" nx":""}">${n}</button>`).join("");
+  const meters=AR.map(a=>{const v=A[a.k],lvl=Math.max(1,Math.round(v/2)),need=tl?2*tl:0;
+    const cells=Array.from({length:8},(_,i)=>`<i class="${i<v?"on":(i<need?"tg":"")}"></i>`).join("");
+    const gap=sel!=null&&tl&&v<need, met=tl&&v>=need, first=a===AR[0];
+    const line=tl?`<b class="tline" style="left:calc(${need}*(100% - 28px)/8 + ${need-.5}*4px)">${first?`<span>${sel==null?"Next: ":""}${ST[tg]}</span>`:""}</b>`:"";
+    return `<div class="mtr${a===bn&&sel==null?" low":""}${gap?" gap":""}${met?" met":""}" style="--c:${COL[lvl]}"><span class="nm">${a.n}${a===bn&&sel==null?"<em>Start here</em>":""}${met?"<em class=ok>Met</em>":""}</span><div class="cells">${cells}${line}</div><span class="v">${v}/8</span></div>`}).join("");
+  let plan;
+  if(sel==null||sel===SI&&!AR.some(a=>A[a.k]<2*tl)){
+    plan=A[bn.k]>=8?`<div class="plan90"><p class="ws" style="margin-top:0">Keep your lead</p><p>Every area is strong. Focus on the few uses that set you apart.</p></div>`:
+    `<div class="plan90"><p class="ai-cap">Your first 90 days</p><p class="ws" style="margin-top:0">Start with ${bn.n.toLowerCase()}</p><p class="why">${P90[bn.k].why}</p><ol>${P90[bn.k].b.map(x=>`<li>${x}</li>`).join("")}</ol></div>`;}
+  else{const gaps=AR.filter(a=>A[a.k]<2*tl);
+    plan=gaps.length?`<div class="plan90"><p class="ai-cap">What it takes</p><p class="ws" style="margin-top:0">To reach ${ST[tg]}</p><ul>${gaps.map(a=>`<li><b>${a.n}:</b> ${ACT[a.k].slice(Math.floor(A[a.k]/2),tl).join(" Then: ")}</li>`).join("")}</ul></div>`:`<div class="plan90"><p class="ws" style="margin-top:0">${ST[tg]}</p><p>Every area is already at or past this stage.</p></div>`}
+  out.innerHTML=`<div class="ai-top"><div><p class="ai-cap">Readiness score</p><p class="ai-idx">${TOT}<small>/ 32</small></p></div><p class="score" style="margin:0">You're at the <b>${ST[SI]}</b> stage</p></div>
+  <div class="track">${track}</div><p class="trk-hint">Tap a stage to see what it takes to get there.</p><p>${STX[SI]}</p>
+  <div class="meters" role="img" aria-label="Scores by area">${meters}</div>${plan}
+  <div class="ai-actions"><button type="button" data-print>Print or save as PDF</button><button type="button" data-sendopen>Send my results to Jack</button></div>
+  <form class="ai-send" id="aisend" hidden novalidate><input type="email" name="email" placeholder="Work email *" required><input type="text" name="company" placeholder="Company"><button type="submit">Send</button><input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px"></form>
+  <p class="ai-send-note" id="aisendnote" hidden>Only your answers, score, and the email above are sent. I'll reply personally with my read on your results.</p>
+  <p class="ainext">This is the work I lead as a fractional or interim CIO. <a href="/contact">Talk through a decision &rarr;</a></p>`;};
+const readout=()=>{const bn=low(),d=new Date().toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"});
+  const rows=AR.map(a=>`<tr><td>${a.n}</td><td><div class="b"><span style="width:${A[a.k]/8*100}%"></span></div></td><td>${A[a.k]}/8</td></tr>`).join("");
+  return `<!doctype html><html><head><meta charset="utf-8"><title>AI readiness readout</title><style>body{font:15px/1.5 system-ui,sans-serif;color:#163A4F;max-width:720px;margin:40px auto;padding:0 24px}h1{font-size:1.5rem;margin:0}.m{color:#5b6b76;font-size:.85rem}table{width:100%;border-collapse:collapse;margin:18px 0}td{padding:8px 0;border-bottom:1px solid #e3e6ea}td:last-child{text-align:right;font-variant-numeric:tabular-nums;width:60px}.b{height:8px;background:#e8edf1;border-radius:4px;width:260px}.b span{display:block;height:100%;background:#163A4F;border-radius:4px}.box{border-left:3px solid #D63C2D;padding:4px 16px;margin-top:18px}footer{margin-top:30px;font-size:.78rem;color:#5b6b76}</style></head><body>
+  <h1>AI readiness readout</h1><p class="m">${d} · Platte Point Advisors · plattepointadvisors.com</p>
+  <p><b>Score ${TOT} of 32 · ${ST[SI]} stage.</b> ${STX[SI]}</p><table>${rows}</table>
+  <div class="box"><p><b>First 90 days: ${bn.n}</b><br>${P90[bn.k].why}</p><ol>${P90[bn.k].b.map(x=>`<li>${x}</li>`).join("")}</ol></div>
+  <footer>Self-assessment for discussion only. Results reflect the answers given and are not an audit or professional advice. Jack Martin, Platte Point Advisors.</footer><script>window.onload=()=>window.print()<\/script></body></html>`;};
+out.addEventListener("click",e=>{const b=e.target.closest("[data-st]");if(b){TOUCHED=true;const i=+b.dataset.st;render(i===SI?null:i);return}
+  if(e.target.closest("[data-print]")){const w=window.open("","_blank");if(w){w.document.write(readout());w.document.close();}return}
+  if(e.target.closest("[data-sendopen]")){const f=document.getElementById("aisend");f.hidden=false;document.getElementById("aisendnote").hidden=false;f.elements.email.focus();}});
+out.addEventListener("submit",async e=>{const f=e.target;if(f.id!=="aisend")return;e.preventDefault();
+  const em=f.elements.email.value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){f.elements.email.focus();return}
+  if(f.elements.botcheck.checked)return;
+  const btn=f.querySelector("button");btn.disabled=true;btn.textContent="Sending…";
+  const data={access_key:W3F_KEY,subject:`AI readiness results: ${ST[SI]} (${TOT}/32)`,from_name:"Platte Point Advisors website",email:em,Company:f.elements.company.value.trim()||"(not given)",Stage:ST[SI],Score:`${TOT} of 32`,"Start here":low().n};
+  AR.forEach(a=>{data[a.n]=`${A[a.k]}/8 (`+a.q.map(q=>ac.querySelector(`input[name="${q}"]:checked`).nextElementSibling.textContent).join("; ")+")"});
+  const done=m=>{f.outerHTML=`<p class="ai-send-note" style="color:#fff">${m}</p>`;document.getElementById("aisendnote").hidden=true;};
+  if(W3F_KEY==="W3F_KEY_HERE"){done("Sent. (Prototype: not actually sent.) You'll hear back within two business days.");return}
+  try{const r=await fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)});const j=await r.json();if(!j.success)throw 0;done("Sent. You'll hear back from me within two business days.");}
+  catch(_){btn.disabled=false;btn.textContent="Send";document.getElementById("aisendnote").textContent="That didn't go through. Please try again, or email me directly.";}});
+ac.addEventListener("submit",e=>{e.preventDefault();A={};
+  for(const a of AR){let t=0;for(const q of a.q){const c=ac.querySelector(`input[name="${q}"]:checked`);if(!c){document.getElementById("aierr").hidden=false;return}t+=+c.value}A[a.k]=t}
+  document.getElementById("aierr").hidden=true;TOT=AR.reduce((s,a)=>s+A[a.k],0);const avg=TOT/8;SI=avg<1.75?0:avg<2.5?1:avg<3.25?2:3;
+  TOUCHED=false;render(null);out.hidden=false;out.focus();});}
+
+document.querySelectorAll(".dd").forEach(d=>{d.addEventListener("click",e=>{if(e.target.closest("a")){d.classList.add("shut");document.activeElement&&document.activeElement.blur();}});d.addEventListener("mouseleave",()=>d.classList.remove("shut"));});
+const ROUTE={"home": "/", "services": "/how-i-help", "ai": "/ai", "about": "/about", "why-platte-point": "/why-platte-point", "contact": "/contact", "introduce": "/introduce", "privacy": "/privacy"},ALIAS=["fractional-cio", "start", "interim", "fractional", "advisory", "situations"];
+const pg=document.querySelector(".page"),id=pg.dataset.page;pg.classList.add("on");
+const h=location.hash.slice(1);
+if(id==="home"&&h){if(ROUTE[h])location.replace(ROUTE[h]);else if(ALIAS.includes(h))location.replace("/how-i-help#"+h);}
+document.querySelectorAll("nav.main a").forEach(a=>{if(a.closest(".dd-panel"))return;const p=a.getAttribute("href");if(p===ROUTE[id]||(id==="services"&&p.startsWith("/how-i-help")&&a.classList.contains("dd-top")))a.setAttribute("aria-current","page")});
+const goSec=()=>{const t=location.hash.slice(1);if(ALIAS.includes(t)){const k=t==="fractional-cio"?"fractional":t;requestAnimationFrame(()=>document.getElementById("sec-"+k)?.scrollIntoView())}};
+if(id==="services"){goSec();addEventListener("hashchange",goSec);}
+pg.querySelectorAll("svg.contours").forEach(topoDraw);
 const mb=document.getElementById("menuBtn"),nav=document.getElementById("nav");
-mb.addEventListener("click",()=>{const o=nav.classList.toggle("open");mb.setAttribute("aria-expanded",o)});
-nav.addEventListener("click",e=>{if(e.target.closest("a")){nav.classList.remove("open");mb.setAttribute("aria-expanded","false")}});
+mb.addEventListener("click",()=>{const o=nav.classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.textContent=o?"Close":"Menu"});
+nav.addEventListener("click",e=>{if(e.target.closest("a")){nav.classList.remove("open");mb.setAttribute("aria-expanded","false");mb.textContent="Menu"}});
 }
 </script>
 <script defer src="/_vercel/insights/script.js"></script>

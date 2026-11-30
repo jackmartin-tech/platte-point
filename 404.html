@@ -667,6 +667,15 @@ main h3{font-size:1.1rem!important}
 .tools .dl a::before{content:"\2193  "}
 .tools .dl a:hover{background:var(--hover);color:#fff;border-color:var(--hover)}
 .tools-note{font-size:.8rem;color:var(--muted);margin-top:14px!important;max-width:70ch}
+
+.faq{border-top:1px solid var(--line);max-width:860px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:16px 0;font-size:1.02rem;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover span:first-child{color:var(--link)}
+.faq .tog{font-size:.82rem;color:var(--link);font-weight:600;white-space:nowrap}
+.faq details[open] .tog::after{content:" \2191"}.faq details:not([open]) .tog::after{content:" \2193"}
+.faq details p{margin:0 0 18px!important;max-width:72ch;color:var(--muted)}
 </style>
 </head>
 <body>

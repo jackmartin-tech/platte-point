@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://plattepointadvisors.com/sitemap.xml
+Sitemap: https://www.plattepointadvisors.com/sitemap.xml

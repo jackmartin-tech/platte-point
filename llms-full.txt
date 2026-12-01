@@ -1,16 +1,16 @@
 # Platte Point Advisors | Fractional and Interim CIO
 
-> Fractional and interim CIO and executive technology advisor for owners and leadership teams. Clear direction on AI, major vendor contracts, and transitions. Based in Traverse City, Michigan; serving clients nationally.
+> Fractional and interim CIO and executive technology advisor for leadership teams. Clear direction on AI, major vendor contracts, and transitions. Based in Traverse City, Michigan; serving clients nationally.
 
 Source: https://www.plattepointadvisors.com/
 
 ![The sun on the Lake Michigan horizon, seen across the Platte River and the dunes at Platte Point](/images/home-hero.jpg)
 
-Fractional & Interim CIO · Serving clients nationally
+Go-Forward Plan · Interim CIO · Fractional CIO · Executive Advisory
 
 # Executive technology leadership, sized to what your business needs.
 
-From a clear go-forward plan to an interim or fractional CIO, I help owners and IT leaders get the big calls right: AI, vendor contracts, and major transitions.
+When technology starts to feel like a risk instead of an advantage, I help you set a clear direction, tie technology to your goals, and frame the big decisions so every investment delivers real value.
 
 [Talk through a decision](/contact)30 minutes. No pitch deck.
 
@@ -18,31 +18,31 @@ How I help
 
 ## Four ways to work together.
 
-[Typically 2 to 6 weeks](/how-i-help#start)
+[](/how-i-help#start)
 
 ### Go-Forward Plan
 
-One decision or one area of your technology, with a clear plan to act on.
+When you face one big question and want a clear answer.
 
-[Typically 3 to 9 months](/how-i-help#interim)
+[](/how-i-help#interim)
 
 ### Interim CIO
 
-Full executive coverage through a leadership gap or transition.
+When the seat is empty, or a transition can't wait.
 
-[A few days a month](/how-i-help#fractional)
+[](/how-i-help#fractional)
 
 ### Fractional CIO
 
-Ongoing senior leadership, without the cost of a full-time hire.
+When you need a CIO's judgment, not a full-time CIO.
 
-[A set monthly session](/how-i-help#advisory)
+[](/how-i-help#advisory)
 
 ### Executive Advisory
 
-A sounding board and coaching for you or your IT leader.
+When your team is in place and you want an experienced second opinion.
 
-- **You set the terms.** Goals, hours, and duration are yours.
+- **On your terms.** Goals, scope, and timeline shaped around your business.
 - **You work with me directly.** No junior team.
 - **Vendor-independent.** No referral fees. Ever.
 
@@ -50,116 +50,129 @@ Situations I'm called in for
 
 ## Sound familiar?
 
-### Your IT leader just left, or you've never had one.
-
-Steady coverage within days, and help hiring the right leader.
-
 ### Everyone's asking about AI, and you need an answer.
 
 A one-page position: where AI fits, and the guardrails to set first.
 
-[Am I behind? Take the 2-minute check →](/ai)
+[Am I behind? Take the 2-minute check →](/ai#ai-check)
 
-### A big vendor contract is up, and nobody has negotiated one like it.
+### Your IT leader just left, or you've never had one.
 
-The real cost, the terms to push back on, and a clear call.
+Steady coverage within days, and a clear path to the right long-term leadership.
 
-### Your technology team isn't keeping up with the business.
+### A major technology contract is up, and it's hard to know what's fair.
 
-The right people, structure, and programs to get ahead of it.
+The real cost, the terms to push back on, and a clear recommendation.
 
-[More situations I'm called in for](/how-i-help#situations)
+### Technology isn't keeping up with the business.
+
+The people, structure, and programs to get ahead of it.
+
+[See more situations I'm called in for →](/how-i-help#situations)
+
+In their words
 
 
 ---
 
 # Fractional CIO, Interim CIO and Executive Advisory | Platte Point Advisors
 
-> Four ways to work together: a go-forward plan, interim CIO, fractional CIO, or executive advisory. Priced up front, with goals, hours, and duration set by you.
+> Four ways to work together: a go-forward plan, interim CIO, fractional CIO, or executive advisory. Priced up front, with goals, scope, and duration set by you.
 
 Source: https://www.plattepointadvisors.com/how-i-help
 
-How I help
+Go-Forward Plan · Interim CIO · Fractional CIO · Executive Advisory
 
-# Four ways to work together.
+# Start with one decision. Go further only if it helps.
 
-Priced up front and agreed in writing. No surprise invoices.
+The first step is usually a Go-Forward Plan: straight answers on your most pressing technology question. Then you decide what's next. The plan is yours either way.
 
-**Set by you.** For every engagement, goals, hours, and duration are yours to define, and they flex as the business changes.
-
-Typically 2 to 6 weeks
-
-## Go-Forward Plan
-
-One decision or one area of your technology, with a clear plan to act on. Many engagements begin here, with no obligation to continue.
+**On your terms.** We shape the goals, scope, and timeline together. Then it's priced up front and agreed in writing. No surprise invoices.
 
 Situations I'm called in for
 
-### It usually starts with a question you can't answer yet.
+## It usually starts with a question you can't answer yet.
 
-Open one to see how I'd start. The first 48 hours begin once we agree to work together. I advise and lead; your team does the hands-on work.
+### Strategy and growth
 
-**$1.2M+ a year**recovered when I renegotiated major vendor contracts as a CIO
+- Where does AI fit in our business, and what do we tell the board?
+- Will our technology deliver the strategic plan?
+- What should our technology roadmap be for the next three years?
+- Which technology investments should we fund this year?
+- What does an acquisition or a new market mean for our technology?
 
-Typically 3 to 9 months
+### Cost and risk
 
-## Interim CIO
+- Is our technology budget the right size, and is it built around our priorities?
+- Are we paying the right price for the technology we use?
+- Should we replace a major system, and how do we choose?
+- Can we answer the board's and examiners' questions on cybersecurity?
 
-Full executive coverage through a leadership departure, a search, or a major change, until your permanent leader is in place.
+### Leadership
 
-Time  
-More involvement, scaled to the transition
+- Who should own technology here, now and long term?
+- How should our technology team be sized and structured for what's next?
+- What new roles and skills will we need, and when?
+- Which programs do we need to run technology well, such as project, vendor, and security management?
+- Is our technology keeping pace with the business?
 
-Your team  
-I work through your managers, who keep daily operations running
+**$1.2M+ a year**recovered when I renegotiated major technology contracts as a CIO
 
-End goal  
-Hand off to the right permanent leader, with the team ready
+Your options
 
-A few days a month
+## Four ways to work together.
 
-## Fractional CIO
+### Go-Forward Plan
 
-Ongoing senior leadership on your team, without the cost of a full-time hire.
+One decision. One short plan: what to do, in what order, and why.
 
-Time  
-A set number of days each month
+Typical length  
+2 to 6 weeks
 
-Duration  
+Involvement  
+Focused working sessions with your leaders
+
+Best when  
+You face one big question and want a clear answer
+
+### Interim CIO
+
+Executive coverage through a departure, a search, or a major change.
+
+Typical length  
+3 to 9 months
+
+Involvement  
+Leading day to day, through your managers
+
+Best when  
+The seat is empty, or a transition can't wait
+
+### Fractional CIO
+
+Ongoing executive leadership, without the cost of a full-time hire.
+
+Typical length  
 Often 6 to 18 months
 
-End goal  
-A team and programs that run well without a full-time CIO
+Involvement  
+A set number of days each month
 
-What gets done
+Best when  
+You need a CIO's judgment, not a full-time CIO
 
-### Technology decisions get made on purpose.
+### Executive Advisory
 
-How it feels
+A private, independent sounding board for executives.
 
-### You stop carrying decisions you don't feel equipped to make.
+Typical length  
+Ongoing
 
-How you're seen
+Involvement  
+A monthly session, plus a call before big decisions
 
-### You walk into the next big meeting with answers, not apologies.
-
-A set monthly session
-
-## Executive Advisory
-
-An experienced, independent voice for owners and leaders, whether you have a technology leader, an IT manager, or an outside provider. We meet monthly, and you can call me before the big decisions. I advise and coach; your team runs the work.
-
-Ask the hard questions in private. Show up ready in public.
-
-### Your team keeps the knowledge
-
-Everything is documented as we go, so your team owns the work when I step away.
-
-### Who I'm not the right fit for
-
-- Help-desk support or managed IT services
-- Staff augmentation or open-ended project work
-- Hands-on coding, system administration, audits, or security testing (I'll help you hire the right firm)
+Best when  
+Your team is in place and you want an experienced second opinion
 
 Questions
 
@@ -171,11 +184,11 @@ An experienced chief information officer who works with your company part-time, 
 
 What's the difference between an interim CIO and a fractional CIO?Answer
 
-An interim CIO steps in during a gap, such as when your IT leader leaves, keeps things steady, and helps you hire the permanent leader. A fractional CIO is ongoing and part-time, for companies that need executive technology leadership but not a full-time executive.
+An interim CIO steps in during a gap, such as when your IT leader leaves, keeps things steady, and helps you plan the right long-term leadership, whether that's a new hire, a fractional CIO, or growing someone from within. A fractional CIO is ongoing and part-time, for companies that need executive technology leadership but not a full-time executive.
 
 How much does a fractional or interim CIO cost?Answer
 
-Every engagement is priced up front and agreed in writing, usually as a fixed fee or a set monthly fee. The price depends on the goals, hours, and duration you set. No surprise invoices.
+Every engagement is priced up front and agreed in writing, usually as a fixed fee or a set monthly fee. The price depends on the goals, scope, and duration you set. No surprise invoices.
 
 Do you work with companies outside Michigan?Answer
 
@@ -185,9 +198,13 @@ Do you do hands-on IT work?Answer
 
 No. I advise, lead, and coach at the executive level. When you need hands-on work, such as support, software development, or security testing, I help you choose and manage the right firm.
 
+What happens when the engagement ends?Answer
+
+Everything is documented as we go, so your team owns the work, and the results keep going after I step away.
+
 What kinds of companies do you work with?Answer
 
-Owners and leadership teams of growing and established companies, especially in regulated, data-heavy industries such as credit unions and banks.
+Leadership teams of growing and established companies, especially in regulated, data-heavy industries such as credit unions and banks.
 
 
 ---
@@ -198,13 +215,13 @@ Owners and leadership teams of growing and established companies, especially in 
 
 Source: https://www.plattepointadvisors.com/ai
 
-An AI playbook for owners and leadership teams
+An AI playbook for executives
 
 # AI with a business case, not a press release.
 
 Where you stand, where to start, and what to buy, build, or wait on. In plain English.
 
-Free AI readiness check
+Free AI readiness check · No sign-up
 
 ## Am I behind?
 
@@ -218,57 +235,67 @@ Every leadership team is asking. This check skips the hype and looks at what act
 
 Your people are likely ahead of your policy. Sources: [St. Louis Fed](https://www.stlouisfed.org/on-the-economy/2026/sep/what-work-does-generative-ai-do), May 2026; [U.S. Census Bureau](https://census.gov/library/stories/2026/05/ai-use-businesses.html), May 2026.
 
-**AI Readiness Check**8 questions · about 2 minutes · instant results
+**Take the check**Pick the answer closest to where you are today.
 
-Free · No sign-up
+8 questions · 2 minutes
 
-Hype vs. reality
+Five steps to AI value
 
 ## Build up one step at a time.
 
-The terms vendors use, in the order most companies should take them on. Each step rests on the one before it.
+The terms vendors use, in the order to take them on, and what each one pays back. Each step rests on the one before it.
 
 1.  Step 1**Guardrails**
 
-    A use policy, approved tools, and clear rules on data.
+    A use policy, approved tools, and data rules.
 
-    Where every company should start.
+    PayoffStops data leaks without banning AI.
+
+    Start here, and fast.
 
     Exploring
 
 2.  Step 2**Everyday AI tools**
 
-    Chat assistants and AI features in software you already own.
+    Chat assistants and AI in software you already own.
 
-    Quick wins on drafting, notes, and research.
+    PayoffHours back every week.
+
+    Measure use, not licenses.
 
     Experimenting
 
 3.  Step 3**AI on your own data**
 
-    Assistants that search and summarize your documents and systems.
+    AI that searches and summarizes your documents and systems.
 
-    Where real value starts. Only as good as your data.
+    PayoffWhere real return starts.
+
+    Fix the data first.
 
     Operating
 
 4.  Step 4**AI agents**
 
-    AI that takes actions, not just answers: updates records, sends messages, files tickets.
+    AI that takes actions: updates records, sends messages.
 
-    Powerful, but someone must own every action it takes.
+    PayoffLower cost to serve.
+
+    Someone owns every action.
 
     Scaling
 
 5.  Step 5**Orchestrated AI**
 
-    Several AI agents and systems working together on whole processes.
+    Agents working together on whole processes.
 
-    Few companies are here. Wait for proven results.
+    PayoffA step change in capacity.
 
-    Scaling
+    Wait until steps 1 to 4 are proven.
 
-**The hidden cost at every level:** usage fees, integration, and upkeep often cost more than the license.
+    Leading
+
+**Each step builds on the last.** AI agents work best on clear guardrails and clean data. Without them, small mistakes can repeat at scale. **The hidden cost at every step:** usage fees, integration, and upkeep often cost more than the license.
 
 A vendor-neutral rule of thumb
 
@@ -280,11 +307,15 @@ Buy
 
 Meeting notes, drafting, basic customer questions. Often already in software you own.
 
+[10 questions to ask a vendor](/downloads/Platte-Point-AI-10-Questions-Before-You-Turn-On-AI.pdf)
+
 Build or customize
 
 ### Work where your data sets you apart.
 
 Your own processes and know-how, where an edge is worth the investment.
+
+[10 questions before you build](/downloads/Platte-Point-AI-10-Questions-Before-You-Build-AI.pdf)
 
 Wait
 
@@ -292,9 +323,39 @@ Wait
 
 Until security, accuracy, and cost are proven for your situation.
 
+Free tools
+
+## Take these to your next leadership meeting.
+
+### AI acceptable use policy template
+
+A ready-to-edit starting point for your leadership team and your attorney, with a one-page employee quick card and a rollout kit to get it adopted.
+
+[Word](/downloads/Platte-Point-AI-Acceptable-Use-Policy-Template.docx)[PDF](/downloads/Platte-Point-AI-Acceptable-Use-Policy-Template.pdf)
+
+### AI board cheat sheet
+
+Ten questions directors should ask management, with good answers and red flags. Two pages, ready for a board packet.
+
+[PDF](/downloads/Platte-Point-AI-Board-Cheat-Sheet.pdf)
+
+### 10 questions before you turn on any AI tool
+
+One page: what to ask a vendor about your data, security, real cost, and exit before you sign, with good answers and red flags.
+
+[PDF](/downloads/Platte-Point-AI-10-Questions-Before-You-Turn-On-AI.pdf)
+
+### 10 questions before you build your own AI
+
+One page for AI on your own data or AI agents: data, permissions, testing, ownership, and run cost, with good answers and red flags.
+
+[PDF](/downloads/Platte-Point-AI-10-Questions-Before-You-Build-AI.pdf)
+
+New to AI policies? Read [the five rules every AI policy needs](/insights/ai-policy-one-page-fix). Templates for discussion only. Not legal advice. Provided as is, without warranty. Review with your own counsel before you adopt them.
+
 AI plan and budget · a Go-Forward Plan · 4 to 6 weeks
 
-## From pressure to a funded plan.
+## Know what to do with AI, and what it will cost.
 
 ### Where you stand
 
@@ -321,30 +382,6 @@ Growing call volume, handled without adding staff.
 How I use AI myself
 
 Every day: as a research analyst, first-draft writer, and sparring partner, and to build working software. I planned and built this website with AI tools.
-
-Free tools
-
-## Take these to your next leadership meeting.
-
-### AI acceptable use policy template
-
-A ready-to-edit starting point for your leadership team and your attorney, with an approved-tool register and employee sign-off.
-
-[Word](/downloads/Platte-Point-AI-Acceptable-Use-Policy-Template.docx)[PDF](/downloads/Platte-Point-AI-Acceptable-Use-Policy-Template.pdf)
-
-### AI board cheat sheet
-
-Ten questions directors should ask management, with good answers and red flags. Two pages, ready for a board packet.
-
-[PDF](/downloads/Platte-Point-AI-Board-Cheat-Sheet.pdf)
-
-### 10 questions before you turn on any AI tool
-
-What to ask a vendor about your data, security, real cost, and exit before you sign. Included in the policy template (Appendix B).
-
-[PDF](/downloads/Platte-Point-AI-Acceptable-Use-Policy-Template.pdf)
-
-New to AI policies? Read [the five rules every AI policy needs](/insights/ai-policy-one-page-fix). Templates for discussion only. Not legal advice. Provided as is, without warranty. Review with your own counsel before you adopt them.
 
 Questions
 
@@ -379,13 +416,13 @@ Source: https://www.plattepointadvisors.com/about
 
 Who you'd be working with
 
-# I started by writing code. I spent the last 13 years on the executive team, deciding what it should do.
+# From writing code to 13 years on the executive team.
 
 Thirty-eight years in technology have taught me that every major shift forces you to relearn the playbook, and reinventing myself through each one has been the best part of the job. I've led through the rise of the internet, the 2008 financial crisis, the move to cloud and mobile, and an entire workforce sent remote overnight in 2020 with zero downtime. I've been through six mergers and acquisitions from both sides of the table. Now I'm helping leadership teams navigate the biggest shift yet: AI.
 
 Every one of those waves raised the same questions your team is asking today: What should we do? What will it really cost? Who will make it work?
 
-I build teams that own the work: clear priorities, straight answers, and room to run. When I step away, the results keep coming.
+My job was making sure technology delivered for the business. I built teams and programs around clear priorities, straight answers, and room to run. When I stepped away, the results kept coming.
 
 Results from my CIO and technology leadership roles
 
@@ -420,6 +457,8 @@ Core platforms, digital banking, mergers, and independent vendor selection.
 Software delivery and technology leadership where data accuracy is everything.
 
 Earlier career in global pharmaceutical R&D and automotive data.
+
+In their words
 
 
 ---
@@ -461,7 +500,7 @@ Send a quick note. You'll hear back from me directly.
 2.  We'll set up 30 minutes that fit your schedule.
 3.  No pitch deck. Just your decision and a straight answer.
 
-Urgent? Call (810) 252-8848.
+Urgent? Call (231) 287-5330.
 
 [Meanwhile, see who you'll be talking with →](/about)
 
@@ -469,7 +508,7 @@ Reach me directly
 
 **E**
 
-**P**[(810) 252-8848](tel:+18102528848)
+**P**[(231) 287-5330](tel:+12312875330)
 
 
 ---
@@ -494,7 +533,7 @@ Reach me directly
 
 **E**
 
-**P**[(810) 252-8848](tel:+18102528848)
+**P**[(231) 287-5330](tel:+12312875330)
 
 
 ---
@@ -549,7 +588,7 @@ If I update this statement, I'll post the revised version here with a new effect
 
 # Insights on AI and Technology Leadership | Platte Point Advisors
 
-> Short, practical articles for owners and leadership teams on AI, vendors, and technology leadership, by fractional CIO Jack Martin.
+> Short, practical articles for executives on AI, strategy, cost and risk, and technology leadership, by fractional CIO Jack Martin.
 
 Source: https://www.plattepointadvisors.com/insights
 
@@ -557,7 +596,7 @@ Insights
 
 # Straight answers on technology decisions.
 
-Short, practical articles for owners and leadership teams on AI, vendors, and technology leadership.
+Short, practical articles for executives on AI, strategy, cost and risk, and technology leadership.
 
 [](/insights/ai-policy-one-page-fix)
 
@@ -614,9 +653,9 @@ The policy is the first step, not the whole plan. Once guardrails are in place, 
 
 **Two free resources to help**
 
-- A ready-to-edit [AI acceptable use policy template](/ai), with an approved-tool register and an employee sign-off.
-- A [two-minute AI readiness check](/ai) that shows your stage, your weakest area, and what to fix first.
+- A ready-to-edit [AI acceptable use policy template](/ai#ai-tools), with a one-page employee quick card and a rollout kit.
+- A [two-minute AI readiness check](/ai#ai-check) that shows your stage, your weakest area, and what to fix first.
 
-**Jack Martin** is the founder of Platte Point Advisors, which provides fractional and interim CIO leadership for owners and leadership teams. He spent 13 years on the executive team as CIO of two credit unions. [More about Jack](/about)
+**Jack Martin** is the founder of Platte Point Advisors, which provides fractional and interim CIO leadership for leadership teams. He spent 13 years on the executive team as CIO of two credit unions. [More about Jack](/about)
 
 This article is for general information and isn't legal advice.

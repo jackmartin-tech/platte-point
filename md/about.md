@@ -8,13 +8,13 @@ Source: https://www.plattepointadvisors.com/about
 
 Who you'd be working with
 
-# I started by writing code. I spent the last 13 years on the executive team, deciding what it should do.
+# From writing code to 13 years on the executive team.
 
 Thirty-eight years in technology have taught me that every major shift forces you to relearn the playbook, and reinventing myself through each one has been the best part of the job. I've led through the rise of the internet, the 2008 financial crisis, the move to cloud and mobile, and an entire workforce sent remote overnight in 2020 with zero downtime. I've been through six mergers and acquisitions from both sides of the table. Now I'm helping leadership teams navigate the biggest shift yet: AI.
 
 Every one of those waves raised the same questions your team is asking today: What should we do? What will it really cost? Who will make it work?
 
-I build teams that own the work: clear priorities, straight answers, and room to run. When I step away, the results keep coming.
+My job was making sure technology delivered for the business. I built teams and programs around clear priorities, straight answers, and room to run. When I stepped away, the results kept coming.
 
 Results from my CIO and technology leadership roles
 
@@ -49,3 +49,5 @@ Core platforms, digital banking, mergers, and independent vendor selection.
 Software delivery and technology leadership where data accuracy is everything.
 
 Earlier career in global pharmaceutical R&D and automotive data.
+
+In their words

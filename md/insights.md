@@ -1,6 +1,6 @@
 # Insights on AI and Technology Leadership | Platte Point Advisors
 
-> Short, practical articles for owners and leadership teams on AI, vendors, and technology leadership, by fractional CIO Jack Martin.
+> Short, practical articles for executives on AI, strategy, cost and risk, and technology leadership, by fractional CIO Jack Martin.
 
 Source: https://www.plattepointadvisors.com/insights
 
@@ -8,7 +8,7 @@ Insights
 
 # Straight answers on technology decisions.
 
-Short, practical articles for owners and leadership teams on AI, vendors, and technology leadership.
+Short, practical articles for executives on AI, strategy, cost and risk, and technology leadership.
 
 [](/insights/ai-policy-one-page-fix)
 

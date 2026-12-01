@@ -40,9 +40,9 @@ The policy is the first step, not the whole plan. Once guardrails are in place, 
 
 **Two free resources to help**
 
-- A ready-to-edit [AI acceptable use policy template](/ai), with an approved-tool register and an employee sign-off.
-- A [two-minute AI readiness check](/ai) that shows your stage, your weakest area, and what to fix first.
+- A ready-to-edit [AI acceptable use policy template](/ai#ai-tools), with a one-page employee quick card and a rollout kit.
+- A [two-minute AI readiness check](/ai#ai-check) that shows your stage, your weakest area, and what to fix first.
 
-**Jack Martin** is the founder of Platte Point Advisors, which provides fractional and interim CIO leadership for owners and leadership teams. He spent 13 years on the executive team as CIO of two credit unions. [More about Jack](/about)
+**Jack Martin** is the founder of Platte Point Advisors, which provides fractional and interim CIO leadership for leadership teams. He spent 13 years on the executive team as CIO of two credit unions. [More about Jack](/about)
 
 This article is for general information and isn't legal advice.

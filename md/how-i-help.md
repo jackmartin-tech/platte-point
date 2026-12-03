@@ -109,6 +109,10 @@ What's the difference between an interim CIO and a fractional CIO?Answer
 
 An interim CIO steps in during a gap, such as when your IT leader leaves, keeps things steady, and helps you plan the right long-term leadership, whether that's a new hire, a fractional CIO, or growing someone from within. A fractional CIO is ongoing and part-time, for companies that need executive technology leadership but not a full-time executive.
 
+Will you work with our IT team and outside providers?Answer
+
+Yes. I work alongside your IT leader, your team, and your providers, including any managed service provider (MSP), not around them. I don't replace them or compete for their work, and since I don't resell services, my only interest is getting the most from the people and partners you already have.
+
 How much does a fractional or interim CIO cost?Answer
 
 Every engagement is priced up front and agreed in writing, usually as a fixed fee or a set monthly fee. The price depends on the goals, scope, and duration you set. No surprise invoices.

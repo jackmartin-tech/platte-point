@@ -14,6 +14,8 @@ When technology starts to feel like a risk instead of an advantage, I help you s
 
 [Talk through a decision](/contact)30 minutes. No pitch deck.
 
+Former CIO of two credit unions, the largest with $2.5B in assets. 38 years in technology.
+
 How I help
 
 ## Four ways to work together.
@@ -42,9 +44,12 @@ When you need a CIO's judgment, not a full-time CIO.
 
 When your team is in place and you want an experienced second opinion.
 
-- **On your terms.** Goals, scope, and timeline shaped around your business.
-- **You work with me directly.** No junior team.
-- **Vendor-independent.** No referral fees. Ever.
+- 
+  **Your terms**Your goals, scope, and timeline.
+- 
+  **Me, not a junior team**The person you meet does the work.
+- 
+  **No vendor ties**No commissions or referral fees.
 
 Situations I'm called in for
 

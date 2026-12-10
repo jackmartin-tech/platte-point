@@ -255,6 +255,38 @@ Your people are likely ahead of your policy. Sources: [St. Louis Fed](https://ww
 
 8 questions · 2 minutes
 
+AI plan and budget · a Go-Forward Plan · 4 to 6 weeks
+
+## Know what to do with AI, and what it will cost.
+
+The organizations getting value from AI aren't the ones using the most of it. They're the ones clear on what it's for, and they agree before a pilot starts on the result that will decide whether it stays. This plan builds both in from the start.
+
+### Where you stand
+
+What's in use, and what your team can support.
+
+### Uses that fit
+
+The few worth doing first.
+
+### Real cost
+
+A budget that includes the run costs.
+
+### A decision built in
+
+A keep-or-stop date, and who runs it if it works.
+
+From my CIO role
+
+**60%**less live-agent demand after deploying an AI assistant in our contact center
+
+Growing call volume, handled without adding staff.
+
+How I use AI myself
+
+Every day: as a research analyst, first-draft writer, and sparring partner, and to build working software. I planned and built this website with AI tools.
+
 Five steps to AI value
 
 ## Build up one step at a time.
@@ -341,55 +373,23 @@ Free tools
 
 ### Is AI paying off?
 
-Five questions for your leadership team on AI you already use: what it changed, what it costs, and what to keep or stop. One page, with a quick score.
+Five questions on AI you already use, from this quarter's decisions to the results you can report. One page, with where to focus next.
 
 [PDF](/downloads/Platte-Point-AI-Is-It-Paying-Off.pdf)
 
 ### Before you fund the next AI project
 
-Six questions to ask before you approve AI spending: the result, buy or build, ownership, real cost, risk, and the exit.
+Five questions to ask before you approve AI spending, from the choices you make now to the results you'll be measured on.
 
 [PDF](/downloads/Platte-Point-AI-Before-You-Fund.pdf)
 
 ### AI oversight for boards
 
-Six questions directors should ask management, what a good answer sounds like, and what to request each quarter.
+Six questions on strategy, vendors, risk, and return, with what good looks like and what to ask for each quarter.
 
 [PDF](/downloads/Platte-Point-AI-Board-Cheat-Sheet.pdf)
 
 One page each, built to print or forward. For discussion only. Not legal or professional advice. New to AI policies? Read [the five rules every AI policy needs](/insights/ai-policy-one-page-fix).
-
-AI plan and budget · a Go-Forward Plan · 4 to 6 weeks
-
-## Know what to do with AI, and what it will cost.
-
-AWS interviews with more than 150 executives found that the organizations getting value from AI weren't the ones using the most of it. They were the ones clear on what it was for. Teams that agreed before a pilot began on the result that would decide its future were also more likely to get it into production. This plan builds both in from the start. Source: AWS, Reimagine: Turning AI into Value (2026).
-
-### Where you stand
-
-What's in use, and what your team can support.
-
-### Uses that fit
-
-The few worth doing first.
-
-### Real cost
-
-A budget that includes the run costs.
-
-### A decision built in
-
-A keep-or-stop date, and who runs it if it works.
-
-From my CIO role
-
-**60%**less live-agent demand after deploying an AI assistant in our contact center
-
-Growing call volume, handled without adding staff.
-
-How I use AI myself
-
-Every day: as a research analyst, first-draft writer, and sparring partner, and to build working software. I planned and built this website with AI tools.
 
 Questions
 
@@ -665,7 +665,7 @@ The policy is the first step, not the whole plan. Once guardrails are in place, 
 
 **Two free resources to help**
 
-- [AI oversight for boards](/ai#ai-tools): six questions directors should ask management, on one page.
+- [AI oversight for boards](/ai#ai-tools): six questions for directors on strategy, return, and risk, on one page.
 - A [two-minute AI readiness check](/ai#ai-check) that shows your stage, your weakest area, and what to fix first.
 
 **Jack Martin** is the founder of Platte Point Advisors, which provides fractional and interim CIO leadership for leadership teams. He spent 13 years on the executive team as CIO of two credit unions. [More about Jack](/about)

@@ -40,7 +40,7 @@ The policy is the first step, not the whole plan. Once guardrails are in place, 
 
 **Two free resources to help**
 
-- [AI oversight for boards](/ai#ai-tools): six questions directors should ask management, on one page.
+- [AI oversight for boards](/ai#ai-tools): six questions for directors on strategy, return, and risk, on one page.
 - A [two-minute AI readiness check](/ai#ai-check) that shows your stage, your weakest area, and what to fix first.
 
 **Jack Martin** is the founder of Platte Point Advisors, which provides fractional and interim CIO leadership for leadership teams. He spent 13 years on the executive team as CIO of two credit unions. [More about Jack](/about)

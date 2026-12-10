@@ -16,22 +16,25 @@ Situations I'm called in for
 
 ## It usually starts with a question you can't answer yet.
 
-### Strategy and growth
+### Set direction and grow
 
 - Where does AI fit in our business, and what do we tell the board?
+- We're paying for AI tools. Are they paying off?
 - Will our technology deliver the strategic plan?
 - What should our technology roadmap be for the next three years?
 - Which technology investments should we fund this year?
 - What does an acquisition or a new market mean for our technology?
 
-### Cost and risk
+### Spend wisely, stay protected
 
 - Is our technology budget the right size, and is it built around our priorities?
 - Are we paying the right price for the technology we use?
 - Should we replace a major system, and how do we choose?
 - Can we answer the board's and examiners' questions on cybersecurity?
+- Is our cybersecurity program the right size for our risk, and do we need a CISO?
+- People are using AI tools we never approved. What now?
 
-### Leadership
+### Build the right team
 
 - Who should own technology here, now and long term?
 - How should our technology team be sized and structured for what's next?
@@ -124,6 +127,10 @@ Yes. I'm based in Traverse City, Michigan, and serve clients nationally, mostly 
 Do you do hands-on IT work?Answer
 
 No. I advise, lead, and coach at the executive level. When you need hands-on work, such as support, software development, or security testing, I help you choose and manage the right firm.
+
+Are you a CISO or a security auditor?Answer
+
+No. I lead cybersecurity at the executive level: sizing the program to your risk, setting priorities and budget, preparing answers for your board and examiners, and deciding whether you need a CISO. Audits, testing, monitoring, and fixes stay with your team, your providers, or a specialist firm, and I help you choose and manage them.
 
 What happens when the engagement ends?Answer
 

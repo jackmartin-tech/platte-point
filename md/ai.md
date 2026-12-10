@@ -50,7 +50,7 @@ The terms vendors use, in the order to take them on, and what each one pays back
 
     PayoffHours back every week.
 
-    Measure use, not licenses.
+    Measure better work, not just use.
 
     Experimenting
 
@@ -96,15 +96,11 @@ Buy
 
 Meeting notes, drafting, basic customer questions. Often already in software you own.
 
-[10 questions to ask a vendor](/downloads/Platte-Point-AI-10-Questions-Before-You-Turn-On-AI.pdf)
-
 Build or customize
 
 ### Work where your data sets you apart.
 
 Your own processes and know-how, where an edge is worth the investment.
-
-[10 questions before you build](/downloads/Platte-Point-AI-10-Questions-Before-You-Build-AI.pdf)
 
 Wait
 
@@ -116,35 +112,31 @@ Free tools
 
 ## Take these to your next leadership meeting.
 
-### AI acceptable use policy template
+### Is AI paying off?
 
-A ready-to-edit starting point for your leadership team and your attorney, with a one-page employee quick card and a rollout kit to get it adopted.
+Five questions for your leadership team on AI you already use: what it changed, what it costs, and what to keep or stop. One page, with a quick score.
 
-[Word](/downloads/Platte-Point-AI-Acceptable-Use-Policy-Template.docx)[PDF](/downloads/Platte-Point-AI-Acceptable-Use-Policy-Template.pdf)
+[PDF](/downloads/Platte-Point-AI-Is-It-Paying-Off.pdf)
 
-### AI board cheat sheet
+### Before you fund the next AI project
 
-Ten questions directors should ask management, with good answers and red flags. Two pages, ready for a board packet.
+Six questions to ask before you approve AI spending: the result, buy or build, ownership, real cost, risk, and the exit.
+
+[PDF](/downloads/Platte-Point-AI-Before-You-Fund.pdf)
+
+### AI oversight for boards
+
+Six questions directors should ask management, what a good answer sounds like, and what to request each quarter.
 
 [PDF](/downloads/Platte-Point-AI-Board-Cheat-Sheet.pdf)
 
-### 10 questions before you turn on any AI tool
-
-One page: what to ask a vendor about your data, security, real cost, and exit before you sign, with good answers and red flags.
-
-[PDF](/downloads/Platte-Point-AI-10-Questions-Before-You-Turn-On-AI.pdf)
-
-### 10 questions before you build your own AI
-
-One page for AI on your own data or AI agents: data, permissions, testing, ownership, and run cost, with good answers and red flags.
-
-[PDF](/downloads/Platte-Point-AI-10-Questions-Before-You-Build-AI.pdf)
-
-New to AI policies? Read [the five rules every AI policy needs](/insights/ai-policy-one-page-fix). Templates for discussion only. Not legal advice. Provided as is, without warranty. Review with your own counsel before you adopt them.
+One page each, built to print or forward. For discussion only. Not legal or professional advice. New to AI policies? Read [the five rules every AI policy needs](/insights/ai-policy-one-page-fix).
 
 AI plan and budget · a Go-Forward Plan · 4 to 6 weeks
 
 ## Know what to do with AI, and what it will cost.
+
+AWS interviews with more than 150 executives found that the organizations getting value from AI weren't the ones using the most of it. They were the ones clear on what it was for. Teams that agreed before a pilot began on the result that would decide its future were also more likely to get it into production. This plan builds both in from the start. Source: AWS, Reimagine: Turning AI into Value (2026).
 
 ### Where you stand
 
@@ -158,9 +150,9 @@ The few worth doing first.
 
 A budget that includes the run costs.
 
-### Roadmap and guardrails
+### A decision built in
 
-Owners, measures, and simple policies.
+A keep-or-stop date, and who runs it if it works.
 
 From my CIO role
 
@@ -186,8 +178,12 @@ With guardrails: one executive owner, a short use policy, and an approved-tool l
 
 Does my company need an AI policy?Answer
 
-Yes, if anyone uses AI at work, and about 45% of U.S. workers already do. A short policy and an approved-tool list protect your data and set clear expectations. The free template above is a starting point to review with your attorney.
+Yes, if anyone uses AI at work, and about 45% of U.S. workers already do. A short policy and an approved-tool list protect your data and set clear expectations. Keep it to one page, review it with your attorney, and pair it with system settings so the rules are enforced, not just written.
 
 Should we buy, build, or wait on AI?Answer
 
 Buy for common tasks that off-the-shelf tools already do well. Build only when AI on your own data creates a real advantage. Wait when the tools are changing fast and the value isn't proven yet.
+
+How do we know if AI is paying off?Answer
+
+Measure results, not usage. Before anything launches, set a baseline, pick one business result to move, and pair it with a quality check, such as faster member service alongside complaint rates. Hours saved only count once you decide what that time goes to.

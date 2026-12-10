@@ -20,5 +20,32 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/downloads/Platte-Point-AI-Acceptable-Use-Policy-Template.pdf",
+      "destination": "/ai#ai-tools",
+      "permanent": true
+    },
+    {
+      "source": "/downloads/Platte-Point-AI-Acceptable-Use-Policy-Template.docx",
+      "destination": "/ai#ai-tools",
+      "permanent": true
+    },
+    {
+      "source": "/downloads/Platte-Point-AI-10-Questions-Before-You-Turn-On-AI.pdf",
+      "destination": "/downloads/Platte-Point-AI-Is-It-Paying-Off.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/downloads/Platte-Point-AI-10-Questions-Before-You-Build-AI.pdf",
+      "destination": "/downloads/Platte-Point-AI-Before-You-Fund.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/downloads/Platte-Point-AI-Board-Cheat-Sheet.docx",
+      "destination": "/downloads/Platte-Point-AI-Board-Cheat-Sheet.pdf",
+      "permanent": true
+    }
   ]
 }
